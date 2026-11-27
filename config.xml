@@ -8144,7 +8144,7 @@ jellyfin.celyn.net
   <revision>
     <username>marcel@172.17.10.11</username>
     <description>/api/interfaces/vip_settings/add_item/ made changes</description>
-    <time>1795777726.95</time>
+    <time>1795777783.97</time>
   </revision>
   <hasync version="1.0.2" persisted_at="1792880336.84" description="HA sync">
     <disablepreempt>0</disablepreempt>
@@ -8168,7 +8168,7 @@ jellyfin.celyn.net
   <gifs version="1.0.0" persisted_at="1791568780.43" description="GIF devices"/>
   <gres version="1.0.0" persisted_at="1791568780.43" description="GRE devices"/>
   <laggs version="1.0.0" persisted_at="1791568780.48" description="LAGG devices"/>
-  <virtualip version="1.0.1" persisted_at="1795777726.95" description="Virtual IP configuration">
+  <virtualip version="1.0.1" persisted_at="1795777783.97" description="Virtual IP configuration">
     <vip uuid="6ac99e50-5e82-43b9-ad47-b6d1c6eeffad">
       <interface>opt3</interface>
       <mode>ipalias</mode>
@@ -8383,6 +8383,23 @@ jellyfin.celyn.net
       <nobind>0</nobind>
       <password>5K9*VTjLpudtF6h$!%dduUs7&amp;GfpWC^pBgtSPGNKfNv7hdvm</password>
       <vhid>18</vhid>
+      <advbase>1</advbase>
+      <advskew>200</advskew>
+      <peer/>
+      <peer6/>
+      <nosync>0</nosync>
+      <descr>CARP IP LAN_MANAGEMENT (v6)</descr>
+    </vip>
+    <vip uuid="a67db44a-8ec3-46b9-85e9-5f6d9f527537">
+      <interface>lan</interface>
+      <mode>carp</mode>
+      <subnet>2a02:a451:f891:a::1</subnet>
+      <subnet_bits>64</subnet_bits>
+      <gateway/>
+      <noexpand>0</noexpand>
+      <nobind>0</nobind>
+      <password>5K9*VTjLpudtF6h$!%dduUs7&amp;GfpWC^pBgtSPGNKfNv7hdvm</password>
+      <vhid>17</vhid>
       <advbase>1</advbase>
       <advskew>200</advskew>
       <peer/>
