@@ -195,9 +195,9 @@ wB1bznrG3F2a2kcixNcvAAAAAAECAwQF&#13;
         <backupcount>60</backupcount>
         <prefixhostname>1</prefixhostname>
       </sftp>
-      <git version="1.0.0" persisted_at="1795861357.20" description="Git Backup Settings">
+      <git version="1.0.0" persisted_at="1795863239.69" description="Git Backup Settings">
         <enabled>1</enabled>
-        <url>ssh://github.com/mhulst22/opnsense.git</url>
+        <url>ssh://github.com/mhulst22/opnsense-vm2.git</url>
         <branch>vm2</branch>
         <force_push>1</force_push>
         <privkey>-----BEGIN OPENSSH PRIVATE KEY-----&#13;
@@ -8142,9 +8142,9 @@ jellyfin.celyn.net
     </netsnmp>
   </OPNsense>
   <revision>
-    <username>(root)@172.17.202.3</username>
-    <description>Merged system,cert,ca,crl,virtualip,OPNsense,ntpd,ifgroups,filter,schedules,aliases,nat,unbound config sections from XMLRPC client.</description>
-    <time>1795861800.97</time>
+    <username>marcel@172.17.10.11</username>
+    <description>/diag_backup.php made changes</description>
+    <time>1795863239.69</time>
   </revision>
   <hasync version="1.0.2" persisted_at="1792880336.84" description="HA sync">
     <disablepreempt>0</disablepreempt>
