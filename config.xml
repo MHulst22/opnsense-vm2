@@ -7342,7 +7342,7 @@ jellyfin.celyn.net
         <MinProtocol_DTLS/>
       </general>
     </trust>
-    <unboundplus version="1.0.15" persisted_at="1796317112.71" description="Unbound configuration">
+    <unboundplus version="1.0.15" persisted_at="1796318237.87" description="Unbound configuration">
       <general>
         <enabled>1</enabled>
         <port>53</port>
@@ -8040,6 +8040,34 @@ jellyfin.celyn.net
           <domain>home.lan</domain>
           <description/>
         </alias>
+        <alias uuid="5461aa99-370f-4747-b5f3-52aed00ca53d">
+          <enabled>1</enabled>
+          <host>bd0ab825-9921-40a9-92ed-54e7466076a0</host>
+          <hostname>prowlarr</hostname>
+          <domain/>
+          <description/>
+        </alias>
+        <alias uuid="22352f64-4dbd-4370-883b-e642d3539fb3">
+          <enabled>1</enabled>
+          <host>bd0ab825-9921-40a9-92ed-54e7466076a0</host>
+          <hostname>deduplarr</hostname>
+          <domain/>
+          <description/>
+        </alias>
+        <alias uuid="c00c35f0-6439-40e5-8029-87afdf228337">
+          <enabled>1</enabled>
+          <host>bd0ab825-9921-40a9-92ed-54e7466076a0</host>
+          <hostname>sonarr</hostname>
+          <domain/>
+          <description/>
+        </alias>
+        <alias uuid="bdf4725f-31a5-434e-b1db-ea2c5507014d">
+          <enabled>1</enabled>
+          <host>bd0ab825-9921-40a9-92ed-54e7466076a0</host>
+          <hostname>radarr</hostname>
+          <domain/>
+          <description/>
+        </alias>
       </aliases>
     </unboundplus>
     <MDNSRepeater version="1.0.1" persisted_at="1791582985.15" description="mdns-repeater settings">
@@ -8157,7 +8185,7 @@ jellyfin.celyn.net
   <revision>
     <username>(root)@172.17.202.3</username>
     <description>Merged system,cert,ca,crl,virtualip,OPNsense,ntpd,ifgroups,filter,schedules,aliases,nat,unbound config sections from XMLRPC client.</description>
-    <time>1796317201.07</time>
+    <time>1796319000.97</time>
   </revision>
   <hasync version="1.0.2" persisted_at="1792880336.84" description="HA sync">
     <disablepreempt>0</disablepreempt>
@@ -8182,27 +8210,10 @@ jellyfin.celyn.net
   <gres version="1.0.0" persisted_at="1791568780.43" description="GRE devices"/>
   <laggs version="1.0.0" persisted_at="1791568780.48" description="LAGG devices"/>
   <virtualip version="1.0.1" persisted_at="1795777783.97" description="Virtual IP configuration">
-    <vip uuid="6ac99e50-5e82-43b9-ad47-b6d1c6eeffad">
-      <interface>opt3</interface>
+    <vip uuid="c544aa72-7029-45ab-8bce-6723f08ccd8c">
+      <interface>lan</interface>
       <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:46::4</subnet>
-      <subnet_bits>64</subnet_bits>
-      <gateway/>
-      <noexpand>0</noexpand>
-      <nobind>0</nobind>
-      <password/>
-      <vhid/>
-      <advbase>1</advbase>
-      <advskew>0</advskew>
-      <peer/>
-      <peer6/>
-      <nosync>0</nosync>
-      <descr>ULA Alias</descr>
-    </vip>
-    <vip uuid="02a6087c-9df9-48f6-9311-12e2bab4d0f7">
-      <interface>opt2</interface>
-      <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:3c::4</subnet>
+      <subnet>fd86:f646:b304:a::4</subnet>
       <subnet_bits>64</subnet_bits>
       <gateway/>
       <noexpand>0</noexpand>
@@ -8233,10 +8244,27 @@ jellyfin.celyn.net
       <nosync>0</nosync>
       <descr>ULA Alias</descr>
     </vip>
-    <vip uuid="c544aa72-7029-45ab-8bce-6723f08ccd8c">
-      <interface>lan</interface>
+    <vip uuid="02a6087c-9df9-48f6-9311-12e2bab4d0f7">
+      <interface>opt2</interface>
       <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:a::4</subnet>
+      <subnet>fd86:f646:b304:3c::4</subnet>
+      <subnet_bits>64</subnet_bits>
+      <gateway/>
+      <noexpand>0</noexpand>
+      <nobind>0</nobind>
+      <password/>
+      <vhid/>
+      <advbase>1</advbase>
+      <advskew>0</advskew>
+      <peer/>
+      <peer6/>
+      <nosync>0</nosync>
+      <descr>ULA Alias</descr>
+    </vip>
+    <vip uuid="6ac99e50-5e82-43b9-ad47-b6d1c6eeffad">
+      <interface>opt3</interface>
+      <mode>ipalias</mode>
+      <subnet>fd86:f646:b304:46::4</subnet>
       <subnet_bits>64</subnet_bits>
       <gateway/>
       <noexpand>0</noexpand>
