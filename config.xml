@@ -8226,7 +8226,7 @@ jellyfin.celyn.net
   <revision>
     <username>(root)@172.17.202.3</username>
     <description>Merged system,cert,ca,crl,virtualip,OPNsense,ntpd,ifgroups,filter,schedules,aliases,nat,unbound config sections from XMLRPC client.</description>
-    <time>1796342401.10</time>
+    <time>1796344200.96</time>
   </revision>
   <hasync version="1.0.2" persisted_at="1792880336.84" description="HA sync">
     <disablepreempt>0</disablepreempt>
@@ -8251,27 +8251,10 @@ jellyfin.celyn.net
   <gres version="1.0.0" persisted_at="1791568780.43" description="GRE devices"/>
   <laggs version="1.0.0" persisted_at="1791568780.48" description="LAGG devices"/>
   <virtualip version="1.0.1" persisted_at="1795777783.97" description="Virtual IP configuration">
-    <vip uuid="6ac99e50-5e82-43b9-ad47-b6d1c6eeffad">
-      <interface>opt3</interface>
+    <vip uuid="c544aa72-7029-45ab-8bce-6723f08ccd8c">
+      <interface>lan</interface>
       <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:46::4</subnet>
-      <subnet_bits>64</subnet_bits>
-      <gateway/>
-      <noexpand>0</noexpand>
-      <nobind>0</nobind>
-      <password/>
-      <vhid/>
-      <advbase>1</advbase>
-      <advskew>0</advskew>
-      <peer/>
-      <peer6/>
-      <nosync>0</nosync>
-      <descr>ULA Alias</descr>
-    </vip>
-    <vip uuid="02a6087c-9df9-48f6-9311-12e2bab4d0f7">
-      <interface>opt2</interface>
-      <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:3c::4</subnet>
+      <subnet>fd86:f646:b304:a::4</subnet>
       <subnet_bits>64</subnet_bits>
       <gateway/>
       <noexpand>0</noexpand>
@@ -8302,10 +8285,27 @@ jellyfin.celyn.net
       <nosync>0</nosync>
       <descr>ULA Alias</descr>
     </vip>
-    <vip uuid="c544aa72-7029-45ab-8bce-6723f08ccd8c">
-      <interface>lan</interface>
+    <vip uuid="02a6087c-9df9-48f6-9311-12e2bab4d0f7">
+      <interface>opt2</interface>
       <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:a::4</subnet>
+      <subnet>fd86:f646:b304:3c::4</subnet>
+      <subnet_bits>64</subnet_bits>
+      <gateway/>
+      <noexpand>0</noexpand>
+      <nobind>0</nobind>
+      <password/>
+      <vhid/>
+      <advbase>1</advbase>
+      <advskew>0</advskew>
+      <peer/>
+      <peer6/>
+      <nosync>0</nosync>
+      <descr>ULA Alias</descr>
+    </vip>
+    <vip uuid="6ac99e50-5e82-43b9-ad47-b6d1c6eeffad">
+      <interface>opt3</interface>
+      <mode>ipalias</mode>
+      <subnet>fd86:f646:b304:46::4</subnet>
       <subnet_bits>64</subnet_bits>
       <gateway/>
       <noexpand>0</noexpand>
