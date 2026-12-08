@@ -550,6 +550,37 @@ FhC85ZFWvO3yOKeMfjReAAAAAAECAwQF&#13;
       <audit>eyJjcmVhdGVkIjp7InVzZXJuYW1lIjoibWFyY2VsQDE3Mi4xNy4xMC4xMiIsInRpbWUiOiIxNzk2NzI5MjM0LjM4IiwiZGVzY3JpcHRpb24iOiJcL2FwaVwvYXBpLnBocCBtYWRlIGNoYW5nZXMifSwidXBkYXRlZCI6eyJ1c2VybmFtZSI6Im1hcmNlbEAxNzIuMTcuMTAuMTIiLCJ0aW1lIjoiMTc5NjcyOTI0Ny4yMiIsImRlc2NyaXB0aW9uIjoiXC9hcGlcL2FwaS5waHAgbWFkZSBjaGFuZ2VzIn0sInVzZXJkYXRhIjp7Im5vdGUiOiIifX0=</audit>
       <associated-rule-id/>
     </rule>
+    <rule uuid="575ea214-4230-4044-9d7c-e5a24c434182">
+      <sequence>602</sequence>
+      <disabled>0</disabled>
+      <nordr>0</nordr>
+      <interface>wan</interface>
+      <ipprotocol/>
+      <protocol>udp</protocol>
+      <source>
+        <network>any</network>
+        <port/>
+        <not>0</not>
+      </source>
+      <destination>
+        <network>wanip</network>
+        <port>40001</port>
+        <not>0</not>
+      </destination>
+      <target>172.17.10.12</target>
+      <local-port>40001</local-port>
+      <poolopts/>
+      <log>0</log>
+      <category/>
+      <descr>Tailscale Relay Server</descr>
+      <tag/>
+      <tagged/>
+      <nosync>0</nosync>
+      <natreflection/>
+      <pass/>
+      <audit>eyJjcmVhdGVkIjp7InVzZXJuYW1lIjoibWFyY2VsQDE3Mi4xNy4xMC4xMiIsInRpbWUiOiIxNzk2NzMxODQ4LjYyIiwiZGVzY3JpcHRpb24iOiJcL2FwaVwvYXBpLnBocCBtYWRlIGNoYW5nZXMifSwidXBkYXRlZCI6eyJ1c2VybmFtZSI6Im1hcmNlbEAxNzIuMTcuMTAuMTIiLCJ0aW1lIjoiMTc5NjczMTg2MS45OCIsImRlc2NyaXB0aW9uIjoiXC9hcGlcL2FwaS5waHAgbWFkZSBjaGFuZ2VzIn0sInVzZXJkYXRhIjp7Im5vdGUiOiIifX0=</audit>
+      <associated-rule-id/>
+    </rule>
   </nat>
   <filter>
     <scrub>
@@ -3647,14 +3678,14 @@ FhC85ZFWvO3yOKeMfjReAAAAAAECAwQF&#13;
             <received-on-not>0</received-on-not>
             <received-on/>
             <direction>in</direction>
-            <ipprotocol>inet</ipprotocol>
+            <ipprotocol>inet46</ipprotocol>
             <protocol>UDP</protocol>
             <icmptype/>
             <icmp6type/>
             <source_net>any</source_net>
             <source_not>0</source_not>
             <source_port/>
-            <destination_net>172.17.10.11</destination_net>
+            <destination_net>HOST_INT_TAILSCALE1</destination_net>
             <destination_not>0</destination_not>
             <destination_port>40000</destination_port>
             <divert-to/>
@@ -3694,7 +3725,68 @@ FhC85ZFWvO3yOKeMfjReAAAAAAECAwQF&#13;
             <shaper1/>
             <shaper2/>
             <description>Tailscale Relay Server</description>
-            <audit>eyJjcmVhdGVkIjp7InVzZXJuYW1lIjoibWFyY2VsQDE3Mi4xNy4xMC4xMiIsInRpbWUiOiIxNzk2NzI5MzY0LjQ1IiwiZGVzY3JpcHRpb24iOiJcL2FwaVwvYXBpLnBocCBtYWRlIGNoYW5nZXMifSwidXBkYXRlZCI6eyJ1c2VybmFtZSI6Im1hcmNlbEAxNzIuMTcuMTAuMTIiLCJ0aW1lIjoiMTc5NjcyOTM2NC40NSIsImRlc2NyaXB0aW9uIjoiXC9hcGlcL2FwaS5waHAgbWFkZSBjaGFuZ2VzIn0sInVzZXJkYXRhIjp7Im5vdGUiOiIifX0=</audit>
+            <audit>eyJjcmVhdGVkIjp7InVzZXJuYW1lIjoibWFyY2VsQDE3Mi4xNy4xMC4xMiIsInRpbWUiOiIxNzk2NzI5MzY0LjQ1IiwiZGVzY3JpcHRpb24iOiJcL2FwaVwvYXBpLnBocCBtYWRlIGNoYW5nZXMifSwidXBkYXRlZCI6eyJ1c2VybmFtZSI6Im1hcmNlbEAxNzIuMTcuMTAuMTIiLCJ0aW1lIjoiMTc5NjczMjc5NC4yOCIsImRlc2NyaXB0aW9uIjoiXC9hcGlcL2FwaS5waHAgbWFkZSBjaGFuZ2VzIn0sInVzZXJkYXRhIjp7Im5vdGUiOiIifX0=</audit>
+          </rule>
+          <rule uuid="91386d1f-2adc-49d2-9238-b27d09e5c88c">
+            <enabled>1</enabled>
+            <statetype>keep</statetype>
+            <state-policy/>
+            <sequence>1738</sequence>
+            <action>pass</action>
+            <quick>1</quick>
+            <interfacenot>0</interfacenot>
+            <interface>wan</interface>
+            <received-on-not>0</received-on-not>
+            <received-on/>
+            <direction>in</direction>
+            <ipprotocol>inet46</ipprotocol>
+            <protocol>UDP</protocol>
+            <icmptype/>
+            <icmp6type/>
+            <source_net>any</source_net>
+            <source_not>0</source_not>
+            <source_port/>
+            <destination_net>HOST_INT_TAILSCALE2</destination_net>
+            <destination_not>0</destination_not>
+            <destination_port>40001</destination_port>
+            <divert-to/>
+            <gateway/>
+            <replyto/>
+            <disablereplyto>0</disablereplyto>
+            <log>1</log>
+            <allowopts>0</allowopts>
+            <nosync>0</nosync>
+            <nopfsync>0</nopfsync>
+            <statetimeout/>
+            <udp-first/>
+            <udp-multiple/>
+            <udp-single/>
+            <max-src-nodes/>
+            <max-src-states/>
+            <max-src-conn/>
+            <max/>
+            <max-src-conn-rate/>
+            <max-src-conn-rates/>
+            <max-pkt-rate-number/>
+            <max-pkt-rate-seconds/>
+            <overload/>
+            <adaptivestart/>
+            <adaptiveend/>
+            <prio/>
+            <set-prio/>
+            <set-prio-low/>
+            <tag/>
+            <tagged/>
+            <tcpflags1/>
+            <tcpflags2/>
+            <tcpflags_any>0</tcpflags_any>
+            <categories/>
+            <sched/>
+            <tos/>
+            <shaper1/>
+            <shaper2/>
+            <description>Tailscale Relay Server</description>
+            <audit>eyJjcmVhdGVkIjp7InVzZXJuYW1lIjoibWFyY2VsQDE3Mi4xNy4xMC4xMiIsInRpbWUiOiIxNzk2NzMxODE4Ljk2IiwiZGVzY3JpcHRpb24iOiJcL2FwaVwvYXBpLnBocCBtYWRlIGNoYW5nZXMifSwidXBkYXRlZCI6eyJ1c2VybmFtZSI6Im1hcmNlbEAxNzIuMTcuMTAuMTIiLCJ0aW1lIjoiMTc5NjczMjgwOC41NyIsImRlc2NyaXB0aW9uIjoiXC9hcGlcL2FwaS5waHAgbWFkZSBjaGFuZ2VzIn0sInVzZXJkYXRhIjp7Im5vdGUiOiIifX0=</audit>
           </rule>
         </rules>
         <snatrules/>
@@ -3704,7 +3796,7 @@ FhC85ZFWvO3yOKeMfjReAAAAAAECAwQF&#13;
       <Lvtemplate version="1.0.0" persisted_at="1793354908.61" description="Firewall Live View filter templates">
         <templates/>
       </Lvtemplate>
-      <Alias version="1.0.1" persisted_at="1795740719.48" description="Firewall aliases">
+      <Alias version="1.0.1" persisted_at="1796732641.01" description="Firewall aliases">
         <geoip>
           <url>https://download.maxmind.com/app/geoip_download?edition_id=GeoLite2-Country-CSV&amp;license_key=AiYZv2ShOA1oqDm9&amp;suffix=zip</url>
         </geoip>
@@ -5675,6 +5767,40 @@ jellyfin.celyn.net
 172.17.70.181
 2a02:a451:f891:46:c638:75ff:fe11:3b6c
 2a02:a451:f891:46:f2f6:c1ff:fecb:e8b0</content>
+            <password/>
+            <username/>
+            <authtype/>
+            <expire/>
+            <categories/>
+            <description/>
+          </alias>
+          <alias uuid="c2b8b02d-2f39-4e8c-9af5-76a32c356b84">
+            <enabled>1</enabled>
+            <name>HOST_INT_TAILSCALE1</name>
+            <type>host</type>
+            <path_expression/>
+            <proto/>
+            <interface/>
+            <counters>0</counters>
+            <updatefreq/>
+            <content>tailscale1.celyn.net</content>
+            <password/>
+            <username/>
+            <authtype/>
+            <expire/>
+            <categories/>
+            <description/>
+          </alias>
+          <alias uuid="1359770a-922f-4c35-a196-0fb5607552d2">
+            <enabled>1</enabled>
+            <name>HOST_INT_TAILSCALE2</name>
+            <type>host</type>
+            <path_expression/>
+            <proto/>
+            <interface/>
+            <counters>0</counters>
+            <updatefreq/>
+            <content>tailscale2.celyn.net</content>
             <password/>
             <username/>
             <authtype/>
@@ -8332,7 +8458,7 @@ jellyfin.celyn.net
   <revision>
     <username>(root)@172.17.202.3</username>
     <description>Merged system,cert,ca,crl,virtualip,OPNsense,ntpd,ifgroups,filter,schedules,aliases,nat,unbound config sections from XMLRPC client.</description>
-    <time>1796731201.07</time>
+    <time>1796733001.15</time>
   </revision>
   <hasync version="1.0.2" persisted_at="1792880336.84" description="HA sync">
     <disablepreempt>0</disablepreempt>
@@ -8357,27 +8483,10 @@ jellyfin.celyn.net
   <gres version="1.0.0" persisted_at="1791568780.43" description="GRE devices"/>
   <laggs version="1.0.0" persisted_at="1791568780.48" description="LAGG devices"/>
   <virtualip version="1.0.1" persisted_at="1795777783.97" description="Virtual IP configuration">
-    <vip uuid="6ac99e50-5e82-43b9-ad47-b6d1c6eeffad">
-      <interface>opt3</interface>
+    <vip uuid="c544aa72-7029-45ab-8bce-6723f08ccd8c">
+      <interface>lan</interface>
       <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:46::4</subnet>
-      <subnet_bits>64</subnet_bits>
-      <gateway/>
-      <noexpand>0</noexpand>
-      <nobind>0</nobind>
-      <password/>
-      <vhid/>
-      <advbase>1</advbase>
-      <advskew>0</advskew>
-      <peer/>
-      <peer6/>
-      <nosync>0</nosync>
-      <descr>ULA Alias</descr>
-    </vip>
-    <vip uuid="02a6087c-9df9-48f6-9311-12e2bab4d0f7">
-      <interface>opt2</interface>
-      <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:3c::4</subnet>
+      <subnet>fd86:f646:b304:a::4</subnet>
       <subnet_bits>64</subnet_bits>
       <gateway/>
       <noexpand>0</noexpand>
@@ -8408,10 +8517,27 @@ jellyfin.celyn.net
       <nosync>0</nosync>
       <descr>ULA Alias</descr>
     </vip>
-    <vip uuid="c544aa72-7029-45ab-8bce-6723f08ccd8c">
-      <interface>lan</interface>
+    <vip uuid="02a6087c-9df9-48f6-9311-12e2bab4d0f7">
+      <interface>opt2</interface>
       <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:a::4</subnet>
+      <subnet>fd86:f646:b304:3c::4</subnet>
+      <subnet_bits>64</subnet_bits>
+      <gateway/>
+      <noexpand>0</noexpand>
+      <nobind>0</nobind>
+      <password/>
+      <vhid/>
+      <advbase>1</advbase>
+      <advskew>0</advskew>
+      <peer/>
+      <peer6/>
+      <nosync>0</nosync>
+      <descr>ULA Alias</descr>
+    </vip>
+    <vip uuid="6ac99e50-5e82-43b9-ad47-b6d1c6eeffad">
+      <interface>opt3</interface>
+      <mode>ipalias</mode>
+      <subnet>fd86:f646:b304:46::4</subnet>
       <subnet_bits>64</subnet_bits>
       <gateway/>
       <noexpand>0</noexpand>
