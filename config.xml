@@ -5968,7 +5968,7 @@ jellyfin.celyn.net
         <interface/>
       </general>
     </Hostwatch>
-    <IDS version="1.1.2" persisted_at="1791568780.41" description="Intrusion detection">
+    <IDS version="1.1.3" persisted_at="1796782051.66" description="Intrusion detection">
       <rules/>
       <policies/>
       <userDefinedRules/>
@@ -6007,6 +6007,9 @@ jellyfin.celyn.net
             <sessionResumption>0</sessionResumption>
             <custom/>
           </tls>
+          <quic>
+            <enable>0</enable>
+          </quic>
         </eveLog>
       </general>
     </IDS>
@@ -6043,7 +6046,7 @@ jellyfin.celyn.net
           <server_port>53001</server_port>
         </general>
       </ddns>
-      <dhcp4 version="1.0.7" persisted_at="1794744688.23" description="Kea DHCPv4 configuration">
+      <dhcp4 version="1.0.8" persisted_at="1796782051.73" description="Kea DHCPv4 configuration">
         <general>
           <enabled>1</enabled>
           <manual_config>0</manual_config>
@@ -6079,6 +6082,8 @@ jellyfin.celyn.net
             <subnet>172.17.60.0/24</subnet>
             <valid_lifetime/>
             <next_server/>
+            <server_hostname/>
+            <boot_file_name/>
             <option_data_autocollect>0</option_data_autocollect>
             <option_data>
               <domain_name_servers>172.17.10.204,172.17.10.203</domain_name_servers>
@@ -6122,6 +6127,8 @@ jellyfin.celyn.net
             <subnet>172.17.50.0/24</subnet>
             <valid_lifetime/>
             <next_server/>
+            <server_hostname/>
+            <boot_file_name/>
             <option_data_autocollect>0</option_data_autocollect>
             <option_data>
               <domain_name_servers>172.17.10.203,172.17.10.204</domain_name_servers>
@@ -6165,6 +6172,8 @@ jellyfin.celyn.net
             <subnet>172.17.70.0/24</subnet>
             <valid_lifetime/>
             <next_server/>
+            <server_hostname/>
+            <boot_file_name/>
             <option_data_autocollect>0</option_data_autocollect>
             <option_data>
               <domain_name_servers>172.17.10.204,172.17.10.203</domain_name_servers>
@@ -6208,6 +6217,8 @@ jellyfin.celyn.net
             <subnet>172.17.10.0/24</subnet>
             <valid_lifetime/>
             <next_server/>
+            <server_hostname/>
+            <boot_file_name/>
             <option_data_autocollect>0</option_data_autocollect>
             <option_data>
               <domain_name_servers>172.17.10.203,172.17.10.204</domain_name_servers>
@@ -6252,6 +6263,8 @@ jellyfin.celyn.net
             <hostname>unifi</hostname>
             <description/>
             <next_server/>
+            <server_hostname/>
+            <boot_file_name/>
             <option_data>
               <domain_name_servers/>
               <domain_search/>
@@ -6274,6 +6287,8 @@ jellyfin.celyn.net
             <hostname>resolver1</hostname>
             <description/>
             <next_server/>
+            <server_hostname/>
+            <boot_file_name/>
             <option_data>
               <domain_name_servers/>
               <domain_search/>
@@ -6296,6 +6311,8 @@ jellyfin.celyn.net
             <hostname>resolver2</hostname>
             <description/>
             <next_server/>
+            <server_hostname/>
+            <boot_file_name/>
             <option_data>
               <domain_name_servers/>
               <domain_search/>
@@ -6318,6 +6335,8 @@ jellyfin.celyn.net
             <hostname>resolver3</hostname>
             <description/>
             <next_server/>
+            <server_hostname/>
+            <boot_file_name/>
             <option_data>
               <domain_name_servers/>
               <domain_search/>
@@ -6340,6 +6359,8 @@ jellyfin.celyn.net
             <hostname>resolver4</hostname>
             <description/>
             <next_server/>
+            <server_hostname/>
+            <boot_file_name/>
             <option_data>
               <domain_name_servers/>
               <domain_search/>
@@ -6362,6 +6383,8 @@ jellyfin.celyn.net
             <hostname>docker</hostname>
             <description/>
             <next_server/>
+            <server_hostname/>
+            <boot_file_name/>
             <option_data>
               <domain_name_servers/>
               <domain_search/>
@@ -6384,6 +6407,8 @@ jellyfin.celyn.net
             <hostname>nas</hostname>
             <description/>
             <next_server/>
+            <server_hostname/>
+            <boot_file_name/>
             <option_data>
               <domain_name_servers/>
               <domain_search/>
@@ -6406,6 +6431,8 @@ jellyfin.celyn.net
             <hostname>NAS-2</hostname>
             <description/>
             <next_server/>
+            <server_hostname/>
+            <boot_file_name/>
             <option_data>
               <domain_name_servers/>
               <domain_search/>
@@ -6428,6 +6455,8 @@ jellyfin.celyn.net
             <hostname>pve-1</hostname>
             <description>pve-nuc</description>
             <next_server/>
+            <server_hostname/>
+            <boot_file_name/>
             <option_data>
               <domain_name_servers/>
               <domain_search/>
@@ -6450,6 +6479,8 @@ jellyfin.celyn.net
             <hostname>jf-server</hostname>
             <description/>
             <next_server/>
+            <server_hostname/>
+            <boot_file_name/>
             <option_data>
               <domain_name_servers/>
               <domain_search/>
@@ -6472,6 +6503,8 @@ jellyfin.celyn.net
             <hostname>tailscale1</hostname>
             <description/>
             <next_server/>
+            <server_hostname/>
+            <boot_file_name/>
             <option_data>
               <domain_name_servers/>
               <domain_search/>
@@ -6494,6 +6527,8 @@ jellyfin.celyn.net
             <hostname>tailscale2</hostname>
             <description/>
             <next_server/>
+            <server_hostname/>
+            <boot_file_name/>
             <option_data>
               <domain_name_servers/>
               <domain_search/>
@@ -6516,6 +6551,8 @@ jellyfin.celyn.net
             <hostname>pve-3</hostname>
             <description/>
             <next_server/>
+            <server_hostname/>
+            <boot_file_name/>
             <option_data>
               <domain_name_servers/>
               <domain_search/>
@@ -6538,6 +6575,8 @@ jellyfin.celyn.net
             <hostname>nginxproxymanager</hostname>
             <description/>
             <next_server/>
+            <server_hostname/>
+            <boot_file_name/>
             <option_data>
               <domain_name_servers/>
               <domain_search/>
@@ -6560,6 +6599,8 @@ jellyfin.celyn.net
             <hostname>shield-wk</hostname>
             <description/>
             <next_server/>
+            <server_hostname/>
+            <boot_file_name/>
             <option_data>
               <domain_name_servers/>
               <domain_search/>
@@ -6582,6 +6623,8 @@ jellyfin.celyn.net
             <hostname>shield-hk</hostname>
             <description/>
             <next_server/>
+            <server_hostname/>
+            <boot_file_name/>
             <option_data>
               <domain_name_servers/>
               <domain_search/>
@@ -6604,6 +6647,8 @@ jellyfin.celyn.net
             <hostname>docker-1</hostname>
             <description/>
             <next_server/>
+            <server_hostname/>
+            <boot_file_name/>
             <option_data>
               <domain_name_servers/>
               <domain_search/>
@@ -6626,6 +6671,8 @@ jellyfin.celyn.net
             <hostname>checkmk</hostname>
             <description/>
             <next_server/>
+            <server_hostname/>
+            <boot_file_name/>
             <option_data>
               <domain_name_servers/>
               <domain_search/>
@@ -6648,6 +6695,8 @@ jellyfin.celyn.net
             <hostname>coreswitch</hostname>
             <description/>
             <next_server/>
+            <server_hostname/>
+            <boot_file_name/>
             <option_data>
               <domain_name_servers/>
               <domain_search/>
@@ -6670,6 +6719,8 @@ jellyfin.celyn.net
             <hostname>switchhobbykamer</hostname>
             <description/>
             <next_server/>
+            <server_hostname/>
+            <boot_file_name/>
             <option_data>
               <domain_name_servers/>
               <domain_search/>
@@ -6692,6 +6743,8 @@ jellyfin.celyn.net
             <hostname>switchwoonkamer</hostname>
             <description/>
             <next_server/>
+            <server_hostname/>
+            <boot_file_name/>
             <option_data>
               <domain_name_servers/>
               <domain_search/>
@@ -6714,6 +6767,8 @@ jellyfin.celyn.net
             <hostname>u7-pro-max</hostname>
             <description/>
             <next_server/>
+            <server_hostname/>
+            <boot_file_name/>
             <option_data>
               <domain_name_servers/>
               <domain_search/>
@@ -6736,6 +6791,8 @@ jellyfin.celyn.net
             <hostname>u7-pro</hostname>
             <description/>
             <next_server/>
+            <server_hostname/>
+            <boot_file_name/>
             <option_data>
               <domain_name_servers/>
               <domain_search/>
@@ -7560,7 +7617,7 @@ jellyfin.celyn.net
         <MinProtocol_DTLS/>
       </general>
     </trust>
-    <unboundplus version="1.0.15" persisted_at="1796386247.81" description="Unbound configuration">
+    <unboundplus version="1.0.16" persisted_at="1796782051.55" description="Unbound configuration">
       <general>
         <enabled>1</enabled>
         <port>53</port>
@@ -7577,7 +7634,7 @@ jellyfin.celyn.net
         <noregrecords>0</noregrecords>
         <txtsupport>0</txtsupport>
         <cacheflush>0</cacheflush>
-        <safesearch>0</safesearch>
+        <safesearch_providers/>
         <local_zone_type>typetransparent</local_zone_type>
         <outgoing_interface/>
         <enable_wpad>0</enable_wpad>
@@ -8456,9 +8513,9 @@ jellyfin.celyn.net
     </netsnmp>
   </OPNsense>
   <revision>
-    <username>(root)@172.17.202.3</username>
-    <description>Merged system,cert,ca,crl,virtualip,OPNsense,ntpd,ifgroups,filter,schedules,aliases,nat,unbound config sections from XMLRPC client.</description>
-    <time>1796781601.22</time>
+    <username>(root)</username>
+    <description>/usr/local/opnsense/mvc/script/run_migrations.php made changes</description>
+    <time>1796782053.38</time>
   </revision>
   <hasync version="1.0.2" persisted_at="1792880336.84" description="HA sync">
     <disablepreempt>0</disablepreempt>
