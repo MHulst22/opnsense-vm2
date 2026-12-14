@@ -7597,10 +7597,347 @@ jellyfin.celyn.net
       </general>
       <destinations/>
     </Syslog>
-    <TrafficShaper version="1.0.3" persisted_at="1791568780.97" description="Traffic shaper">
-      <pipes/>
-      <queues/>
-      <rules/>
+    <TrafficShaper version="1.0.3" persisted_at="1797129331.75" description="Traffic shaper">
+      <pipes>
+        <pipe uuid="7c8f4ba7-94d6-441c-bcd2-793ace5f2047">
+          <number>10000</number>
+          <enabled>1</enabled>
+          <bandwidth>5</bandwidth>
+          <bandwidthMetric>Mbit</bandwidthMetric>
+          <queue/>
+          <mask>none</mask>
+          <buckets/>
+          <scheduler/>
+          <codel_enable>0</codel_enable>
+          <codel_target/>
+          <codel_interval/>
+          <codel_ecn_enable>0</codel_ecn_enable>
+          <pie_enable>0</pie_enable>
+          <fqcodel_quantum/>
+          <fqcodel_limit/>
+          <fqcodel_flows/>
+          <origin>TrafficShaper</origin>
+          <delay/>
+          <description>Pipe 5 Mbit</description>
+        </pipe>
+        <pipe uuid="b63155af-9a47-4a27-a493-0035b5071dd3">
+          <number>10001</number>
+          <enabled>1</enabled>
+          <bandwidth>250</bandwidth>
+          <bandwidthMetric>Mbit</bandwidthMetric>
+          <queue/>
+          <mask>none</mask>
+          <buckets/>
+          <scheduler/>
+          <codel_enable>0</codel_enable>
+          <codel_target/>
+          <codel_interval/>
+          <codel_ecn_enable>0</codel_ecn_enable>
+          <pie_enable>0</pie_enable>
+          <fqcodel_quantum/>
+          <fqcodel_limit/>
+          <fqcodel_flows/>
+          <origin>TrafficShaper</origin>
+          <delay/>
+          <description>Pipe 250 Mbit</description>
+        </pipe>
+        <pipe uuid="0df7b7c9-2a09-4004-a41b-e144aa6f319e">
+          <number>10002</number>
+          <enabled>1</enabled>
+          <bandwidth>875</bandwidth>
+          <bandwidthMetric>Mbit</bandwidthMetric>
+          <queue/>
+          <mask>none</mask>
+          <buckets/>
+          <scheduler>fq_codel</scheduler>
+          <codel_enable>0</codel_enable>
+          <codel_target/>
+          <codel_interval/>
+          <codel_ecn_enable>1</codel_ecn_enable>
+          <pie_enable>0</pie_enable>
+          <fqcodel_quantum/>
+          <fqcodel_limit/>
+          <fqcodel_flows/>
+          <origin>TrafficShaper</origin>
+          <delay/>
+          <description>Pipe WAN FQ Codel Down</description>
+        </pipe>
+        <pipe uuid="a20747fc-f8a8-46cf-9f65-77e59509ce08">
+          <number>10003</number>
+          <enabled>1</enabled>
+          <bandwidth>710</bandwidth>
+          <bandwidthMetric>Mbit</bandwidthMetric>
+          <queue/>
+          <mask>none</mask>
+          <buckets/>
+          <scheduler>fq_codel</scheduler>
+          <codel_enable>0</codel_enable>
+          <codel_target/>
+          <codel_interval/>
+          <codel_ecn_enable>1</codel_ecn_enable>
+          <pie_enable>0</pie_enable>
+          <fqcodel_quantum/>
+          <fqcodel_limit/>
+          <fqcodel_flows/>
+          <origin>TrafficShaper</origin>
+          <delay/>
+          <description>Pipe WAN FQ Codel Up</description>
+        </pipe>
+        <pipe uuid="bfe8c0aa-70af-4053-afc8-56045b4a7341">
+          <number>10004</number>
+          <enabled>1</enabled>
+          <bandwidth>10</bandwidth>
+          <bandwidthMetric>Mbit</bandwidthMetric>
+          <queue/>
+          <mask>none</mask>
+          <buckets/>
+          <scheduler/>
+          <codel_enable>0</codel_enable>
+          <codel_target/>
+          <codel_interval/>
+          <codel_ecn_enable>0</codel_ecn_enable>
+          <pie_enable>0</pie_enable>
+          <fqcodel_quantum/>
+          <fqcodel_limit/>
+          <fqcodel_flows/>
+          <origin>TrafficShaper</origin>
+          <delay/>
+          <description>Pipe Control Plane Down</description>
+        </pipe>
+        <pipe uuid="9ed6427a-bdcb-489e-b047-eac08a3f4a70">
+          <number>10005</number>
+          <enabled>1</enabled>
+          <bandwidth>10</bandwidth>
+          <bandwidthMetric>Mbit</bandwidthMetric>
+          <queue/>
+          <mask>none</mask>
+          <buckets/>
+          <scheduler/>
+          <codel_enable>0</codel_enable>
+          <codel_target/>
+          <codel_interval/>
+          <codel_ecn_enable>0</codel_ecn_enable>
+          <pie_enable>0</pie_enable>
+          <fqcodel_quantum/>
+          <fqcodel_limit/>
+          <fqcodel_flows/>
+          <origin>TrafficShaper</origin>
+          <delay/>
+          <description>Pipe Control Plane Up</description>
+        </pipe>
+      </pipes>
+      <queues>
+        <queue uuid="91272756-e2bf-4b01-b7d3-708e798d2562">
+          <number>10000</number>
+          <enabled>1</enabled>
+          <pipe>7c8f4ba7-94d6-441c-bcd2-793ace5f2047</pipe>
+          <weight>100</weight>
+          <mask>src-ip</mask>
+          <buckets/>
+          <codel_enable>0</codel_enable>
+          <codel_target/>
+          <codel_interval/>
+          <codel_ecn_enable>0</codel_ecn_enable>
+          <pie_enable>0</pie_enable>
+          <description>Throttle traffic to 5 Mbit</description>
+          <origin>TrafficShaper</origin>
+        </queue>
+        <queue uuid="6accd56f-e738-4d1f-96ac-95e160c8b111">
+          <number>10001</number>
+          <enabled>1</enabled>
+          <pipe>0df7b7c9-2a09-4004-a41b-e144aa6f319e</pipe>
+          <weight>100</weight>
+          <mask>none</mask>
+          <buckets/>
+          <codel_enable>0</codel_enable>
+          <codel_target/>
+          <codel_interval/>
+          <codel_ecn_enable>0</codel_ecn_enable>
+          <pie_enable>0</pie_enable>
+          <description>Q WAN FQ Codel Down</description>
+          <origin>TrafficShaper</origin>
+        </queue>
+        <queue uuid="001b2913-407f-46d0-aee7-8711bb35715d">
+          <number>10002</number>
+          <enabled>1</enabled>
+          <pipe>a20747fc-f8a8-46cf-9f65-77e59509ce08</pipe>
+          <weight>100</weight>
+          <mask>none</mask>
+          <buckets/>
+          <codel_enable>0</codel_enable>
+          <codel_target/>
+          <codel_interval/>
+          <codel_ecn_enable>0</codel_ecn_enable>
+          <pie_enable>0</pie_enable>
+          <description>Q WAN FQ Codel Up</description>
+          <origin>TrafficShaper</origin>
+        </queue>
+        <queue uuid="31b7f399-923f-4613-979c-f18164b10c64">
+          <number>10003</number>
+          <enabled>1</enabled>
+          <pipe>bfe8c0aa-70af-4053-afc8-56045b4a7341</pipe>
+          <weight>100</weight>
+          <mask>none</mask>
+          <buckets/>
+          <codel_enable>0</codel_enable>
+          <codel_target/>
+          <codel_interval/>
+          <codel_ecn_enable>0</codel_ecn_enable>
+          <pie_enable>0</pie_enable>
+          <description>Q Control Plane Down</description>
+          <origin>TrafficShaper</origin>
+        </queue>
+        <queue uuid="ec99ba04-4ae3-4981-a332-cfd14ead0c2b">
+          <number>10004</number>
+          <enabled>1</enabled>
+          <pipe>9ed6427a-bdcb-489e-b047-eac08a3f4a70</pipe>
+          <weight>100</weight>
+          <mask>none</mask>
+          <buckets/>
+          <codel_enable>0</codel_enable>
+          <codel_target/>
+          <codel_interval/>
+          <codel_ecn_enable>0</codel_ecn_enable>
+          <pie_enable>0</pie_enable>
+          <description>Q Control Plane Up</description>
+          <origin>TrafficShaper</origin>
+        </queue>
+      </queues>
+      <rules>
+        <rule uuid="d474ca13-fd90-4347-8126-14521fd0e28f">
+          <enabled>0</enabled>
+          <sequence>201</sequence>
+          <interface>opt2</interface>
+          <interface2/>
+          <proto>ip</proto>
+          <iplen/>
+          <source>any</source>
+          <source_not>0</source_not>
+          <src_port>any</src_port>
+          <destination>any</destination>
+          <destination_not>0</destination_not>
+          <dst_port>any</dst_port>
+          <dscp/>
+          <direction/>
+          <target>7c8f4ba7-94d6-441c-bcd2-793ace5f2047</target>
+          <description>Restrict traffic from Guest Network</description>
+          <origin>TrafficShaper</origin>
+        </rule>
+        <rule uuid="b33eed60-b2da-454d-a5de-12c6afa3418d">
+          <enabled>1</enabled>
+          <sequence>101</sequence>
+          <interface>wan</interface>
+          <interface2/>
+          <proto>ip</proto>
+          <iplen/>
+          <source>any</source>
+          <source_not>0</source_not>
+          <src_port>any</src_port>
+          <destination>any</destination>
+          <destination_not>0</destination_not>
+          <dst_port>any</dst_port>
+          <dscp/>
+          <direction>in</direction>
+          <target>6accd56f-e738-4d1f-96ac-95e160c8b111</target>
+          <description>FQ-Codel on incoming WAN traffic</description>
+          <origin>TrafficShaper</origin>
+        </rule>
+        <rule uuid="dec86f23-c26d-4941-802c-ee396e00f630">
+          <enabled>1</enabled>
+          <sequence>102</sequence>
+          <interface>wan</interface>
+          <interface2/>
+          <proto>ip</proto>
+          <iplen/>
+          <source>any</source>
+          <source_not>0</source_not>
+          <src_port>any</src_port>
+          <destination>any</destination>
+          <destination_not>0</destination_not>
+          <dst_port>any</dst_port>
+          <dscp/>
+          <direction>out</direction>
+          <target>001b2913-407f-46d0-aee7-8711bb35715d</target>
+          <description>FQ-Codel on outgoing WAN traffic</description>
+          <origin>TrafficShaper</origin>
+        </rule>
+        <rule uuid="8b23f834-d1da-49d4-88f0-df455d8ec85c">
+          <enabled>1</enabled>
+          <sequence>1</sequence>
+          <interface>wan</interface>
+          <interface2/>
+          <proto>ipv6-icmp</proto>
+          <iplen/>
+          <source>any</source>
+          <source_not>0</source_not>
+          <src_port>any</src_port>
+          <destination>any</destination>
+          <destination_not>0</destination_not>
+          <dst_port>any</dst_port>
+          <dscp/>
+          <direction>in</direction>
+          <target>31b7f399-923f-4613-979c-f18164b10c64</target>
+          <description>ICMPv6</description>
+          <origin>TrafficShaper</origin>
+        </rule>
+        <rule uuid="e049ca71-bd6b-4d13-b63e-9c78412882d1">
+          <enabled>1</enabled>
+          <sequence>2</sequence>
+          <interface>wan</interface>
+          <interface2/>
+          <proto>ipv6-icmp</proto>
+          <iplen/>
+          <source>any</source>
+          <source_not>0</source_not>
+          <src_port>any</src_port>
+          <destination>any</destination>
+          <destination_not>0</destination_not>
+          <dst_port>any</dst_port>
+          <dscp/>
+          <direction>out</direction>
+          <target>ec99ba04-4ae3-4981-a332-cfd14ead0c2b</target>
+          <description>ICMPv6</description>
+          <origin>TrafficShaper</origin>
+        </rule>
+        <rule uuid="6ba24b0e-2905-4efc-b32d-f359382ca399">
+          <enabled>1</enabled>
+          <sequence>3</sequence>
+          <interface>wan</interface>
+          <interface2/>
+          <proto>icmp</proto>
+          <iplen/>
+          <source>any</source>
+          <source_not>0</source_not>
+          <src_port>any</src_port>
+          <destination>any</destination>
+          <destination_not>0</destination_not>
+          <dst_port>any</dst_port>
+          <dscp/>
+          <direction>in</direction>
+          <target>31b7f399-923f-4613-979c-f18164b10c64</target>
+          <description>ICMPv4</description>
+          <origin>TrafficShaper</origin>
+        </rule>
+        <rule uuid="56b93d58-a1b4-45df-854a-f71ca7d4abd4">
+          <enabled>1</enabled>
+          <sequence>4</sequence>
+          <interface>wan</interface>
+          <interface2/>
+          <proto>icmp</proto>
+          <iplen/>
+          <source>any</source>
+          <source_not>0</source_not>
+          <src_port>any</src_port>
+          <destination>any</destination>
+          <destination_not>0</destination_not>
+          <dst_port>any</dst_port>
+          <dscp/>
+          <direction>out</direction>
+          <target>ec99ba04-4ae3-4981-a332-cfd14ead0c2b</target>
+          <description>ICMPv4</description>
+          <origin>TrafficShaper</origin>
+        </rule>
+      </rules>
     </TrafficShaper>
     <trust>
       <general version="1.0.2" persisted_at="1791576750.74" description="Trust general settings">
@@ -8514,8 +8851,8 @@ jellyfin.celyn.net
   </OPNsense>
   <revision>
     <username>(root)@172.17.202.3</username>
-    <description>Merged system,cert,ca,crl,virtualip,OPNsense,ntpd,ifgroups,filter,schedules,aliases,nat,unbound config sections from XMLRPC client.</description>
-    <time>1797258601.16</time>
+    <description>Merged system,cert,ca,crl,virtualip,sysctl,OPNsense,ntpd,ifgroups,filter,schedules,aliases,nat,unbound config sections from XMLRPC client.</description>
+    <time>1797260401.19</time>
   </revision>
   <hasync version="1.0.2" persisted_at="1792880336.84" description="HA sync">
     <disablepreempt>0</disablepreempt>
@@ -8540,27 +8877,10 @@ jellyfin.celyn.net
   <gres version="1.0.0" persisted_at="1791568780.43" description="GRE devices"/>
   <laggs version="1.0.0" persisted_at="1791568780.48" description="LAGG devices"/>
   <virtualip version="1.0.1" persisted_at="1795777783.97" description="Virtual IP configuration">
-    <vip uuid="c544aa72-7029-45ab-8bce-6723f08ccd8c">
-      <interface>lan</interface>
+    <vip uuid="6ac99e50-5e82-43b9-ad47-b6d1c6eeffad">
+      <interface>opt3</interface>
       <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:a::4</subnet>
-      <subnet_bits>64</subnet_bits>
-      <gateway/>
-      <noexpand>0</noexpand>
-      <nobind>0</nobind>
-      <password/>
-      <vhid/>
-      <advbase>1</advbase>
-      <advskew>0</advskew>
-      <peer/>
-      <peer6/>
-      <nosync>0</nosync>
-      <descr>ULA Alias</descr>
-    </vip>
-    <vip uuid="b634ed89-2a20-4634-85f8-0c77844d36e6">
-      <interface>opt1</interface>
-      <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:32::4</subnet>
+      <subnet>fd86:f646:b304:46::4</subnet>
       <subnet_bits>64</subnet_bits>
       <gateway/>
       <noexpand>0</noexpand>
@@ -8591,10 +8911,27 @@ jellyfin.celyn.net
       <nosync>0</nosync>
       <descr>ULA Alias</descr>
     </vip>
-    <vip uuid="6ac99e50-5e82-43b9-ad47-b6d1c6eeffad">
-      <interface>opt3</interface>
+    <vip uuid="b634ed89-2a20-4634-85f8-0c77844d36e6">
+      <interface>opt1</interface>
       <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:46::4</subnet>
+      <subnet>fd86:f646:b304:32::4</subnet>
+      <subnet_bits>64</subnet_bits>
+      <gateway/>
+      <noexpand>0</noexpand>
+      <nobind>0</nobind>
+      <password/>
+      <vhid/>
+      <advbase>1</advbase>
+      <advskew>0</advskew>
+      <peer/>
+      <peer6/>
+      <nosync>0</nosync>
+      <descr>ULA Alias</descr>
+    </vip>
+    <vip uuid="c544aa72-7029-45ab-8bce-6723f08ccd8c">
+      <interface>lan</interface>
+      <mode>ipalias</mode>
+      <subnet>fd86:f646:b304:a::4</subnet>
       <subnet_bits>64</subnet_bits>
       <gateway/>
       <noexpand>0</noexpand>
