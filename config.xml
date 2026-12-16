@@ -3911,7 +3911,7 @@ FhC85ZFWvO3yOKeMfjReAAAAAAECAwQF&#13;
             <audit>eyJjcmVhdGVkIjp7InVzZXJuYW1lIjoibWFyY2VsQDE3Mi4xNy41MC4xMDUiLCJ0aW1lIjoiMTc5NzQzNDcyMi4wOCIsImRlc2NyaXB0aW9uIjoiXC9hcGlcL2FwaS5waHAgbWFkZSBjaGFuZ2VzIn0sInVwZGF0ZWQiOnsidXNlcm5hbWUiOiJtYXJjZWxAMTcyLjE3LjUwLjEwNSIsInRpbWUiOiIxNzk3NDM0NzIyLjA4IiwiZGVzY3JpcHRpb24iOiJcL2FwaVwvYXBpLnBocCBtYWRlIGNoYW5nZXMifSwidXNlcmRhdGEiOnsibm90ZSI6IiJ9fQ==</audit>
           </rule>
           <rule uuid="69e1f7fa-78f4-422d-9696-1a29f449ca6a">
-            <enabled>1</enabled>
+            <enabled>0</enabled>
             <statetype>keep</statetype>
             <state-policy/>
             <sequence>1</sequence>
@@ -3927,6 +3927,67 @@ FhC85ZFWvO3yOKeMfjReAAAAAAECAwQF&#13;
             <icmptype/>
             <icmp6type/>
             <source_net>172.17.10.201</source_net>
+            <source_not>0</source_not>
+            <source_port/>
+            <destination_net>NW_INT4_LOCAL_RANGES</destination_net>
+            <destination_not>1</destination_not>
+            <destination_port/>
+            <divert-to/>
+            <gateway>GW_PROTON_VPN_NL_V4</gateway>
+            <replyto/>
+            <disablereplyto>0</disablereplyto>
+            <log>0</log>
+            <allowopts>0</allowopts>
+            <nosync>0</nosync>
+            <nopfsync>0</nopfsync>
+            <statetimeout/>
+            <udp-first/>
+            <udp-multiple/>
+            <udp-single/>
+            <max-src-nodes/>
+            <max-src-states/>
+            <max-src-conn/>
+            <max/>
+            <max-src-conn-rate/>
+            <max-src-conn-rates/>
+            <max-pkt-rate-number/>
+            <max-pkt-rate-seconds/>
+            <overload/>
+            <adaptivestart/>
+            <adaptiveend/>
+            <prio/>
+            <set-prio/>
+            <set-prio-low/>
+            <tag/>
+            <tagged/>
+            <tcpflags1/>
+            <tcpflags2/>
+            <tcpflags_any>0</tcpflags_any>
+            <categories/>
+            <sched/>
+            <tos/>
+            <shaper1/>
+            <shaper2/>
+            <description>TEST ROUTING PROTON VPN</description>
+            <audit>eyJjcmVhdGVkIjp7InVzZXJuYW1lIjoibWFyY2VsQDE3Mi4xNy41MC4xMDUiLCJ0aW1lIjoiMTc5NzQ2MDk3Ni4wMyIsImRlc2NyaXB0aW9uIjoiXC9hcGlcL2FwaS5waHAgbWFkZSBjaGFuZ2VzIn0sInVwZGF0ZWQiOnsidXNlcm5hbWUiOiJtYXJjZWxAMTcyLjE3LjUwLjEwNSIsInRpbWUiOiIxNzk3NDYyOTA3LjM5IiwiZGVzY3JpcHRpb24iOiJcL2FwaVwvYXBpLnBocCBtYWRlIGNoYW5nZXMifSwidXNlcmRhdGEiOnsibm90ZSI6IiJ9fQ==</audit>
+          </rule>
+          <rule uuid="0a3e1d03-2840-48a6-92a7-5c3c83968326">
+            <enabled>1</enabled>
+            <statetype>keep</statetype>
+            <state-policy/>
+            <sequence>2</sequence>
+            <action>pass</action>
+            <quick>1</quick>
+            <interfacenot>0</interfacenot>
+            <interface>opt1</interface>
+            <received-on-not>0</received-on-not>
+            <received-on/>
+            <direction>in</direction>
+            <ipprotocol>inet</ipprotocol>
+            <protocol>any</protocol>
+            <icmptype/>
+            <icmp6type/>
+            <source_net>172.17.50.105</source_net>
             <source_not>0</source_not>
             <source_port/>
             <destination_net>NW_INT4_LOCAL_RANGES</destination_net>
@@ -3969,7 +4030,7 @@ FhC85ZFWvO3yOKeMfjReAAAAAAECAwQF&#13;
             <shaper1/>
             <shaper2/>
             <description/>
-            <audit>eyJjcmVhdGVkIjp7InVzZXJuYW1lIjoibWFyY2VsQDE3Mi4xNy41MC4xMDUiLCJ0aW1lIjoiMTc5NzQ2MDk3Ni4wMyIsImRlc2NyaXB0aW9uIjoiXC9hcGlcL2FwaS5waHAgbWFkZSBjaGFuZ2VzIn0sInVwZGF0ZWQiOnsidXNlcm5hbWUiOiJtYXJjZWxAMTcyLjE3LjUwLjEwNSIsInRpbWUiOiIxNzk3NDYxOTIzLjcxIiwiZGVzY3JpcHRpb24iOiJcL2FwaVwvYXBpLnBocCBtYWRlIGNoYW5nZXMifSwidXNlcmRhdGEiOnsibm90ZSI6IiJ9fQ==</audit>
+            <audit>eyJjcmVhdGVkIjp7InVzZXJuYW1lIjoibWFyY2VsQDE3Mi4xNy41MC4xMDUiLCJ0aW1lIjoiMTc5NzQ2MjUxNC43NCIsImRlc2NyaXB0aW9uIjoiXC9hcGlcL2FwaS5waHAgbWFkZSBjaGFuZ2VzIn0sInVwZGF0ZWQiOnsidXNlcm5hbWUiOiJtYXJjZWxAMTcyLjE3LjUwLjEwNSIsInRpbWUiOiIxNzk3NDYyNTE0Ljc0IiwiZGVzY3JpcHRpb24iOiJcL2FwaVwvYXBpLnBocCBtYWRlIGNoYW5nZXMifSwidXNlcmRhdGEiOnsibm90ZSI6IiJ9fQ==</audit>
           </rule>
         </rules>
         <snatrules/>
@@ -9035,7 +9096,7 @@ jellyfin.celyn.net
   <revision>
     <username>(root)@172.17.202.3</username>
     <description>Merged system,cert,ca,crl,virtualip,sysctl,OPNsense,ntpd,ifgroups,filter,schedules,aliases,nat,unbound config sections from XMLRPC client.</description>
-    <time>1797462001.24</time>
+    <time>1797463801.16</time>
   </revision>
   <hasync version="1.0.2" persisted_at="1792880336.84" description="HA sync">
     <disablepreempt>0</disablepreempt>
@@ -9060,27 +9121,10 @@ jellyfin.celyn.net
   <gres version="1.0.0" persisted_at="1791568780.43" description="GRE devices"/>
   <laggs version="1.0.0" persisted_at="1791568780.48" description="LAGG devices"/>
   <virtualip version="1.0.1" persisted_at="1795777783.97" description="Virtual IP configuration">
-    <vip uuid="6ac99e50-5e82-43b9-ad47-b6d1c6eeffad">
-      <interface>opt3</interface>
+    <vip uuid="c544aa72-7029-45ab-8bce-6723f08ccd8c">
+      <interface>lan</interface>
       <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:46::4</subnet>
-      <subnet_bits>64</subnet_bits>
-      <gateway/>
-      <noexpand>0</noexpand>
-      <nobind>0</nobind>
-      <password/>
-      <vhid/>
-      <advbase>1</advbase>
-      <advskew>0</advskew>
-      <peer/>
-      <peer6/>
-      <nosync>0</nosync>
-      <descr>ULA Alias</descr>
-    </vip>
-    <vip uuid="02a6087c-9df9-48f6-9311-12e2bab4d0f7">
-      <interface>opt2</interface>
-      <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:3c::4</subnet>
+      <subnet>fd86:f646:b304:a::4</subnet>
       <subnet_bits>64</subnet_bits>
       <gateway/>
       <noexpand>0</noexpand>
@@ -9111,10 +9155,27 @@ jellyfin.celyn.net
       <nosync>0</nosync>
       <descr>ULA Alias</descr>
     </vip>
-    <vip uuid="c544aa72-7029-45ab-8bce-6723f08ccd8c">
-      <interface>lan</interface>
+    <vip uuid="02a6087c-9df9-48f6-9311-12e2bab4d0f7">
+      <interface>opt2</interface>
       <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:a::4</subnet>
+      <subnet>fd86:f646:b304:3c::4</subnet>
+      <subnet_bits>64</subnet_bits>
+      <gateway/>
+      <noexpand>0</noexpand>
+      <nobind>0</nobind>
+      <password/>
+      <vhid/>
+      <advbase>1</advbase>
+      <advskew>0</advskew>
+      <peer/>
+      <peer6/>
+      <nosync>0</nosync>
+      <descr>ULA Alias</descr>
+    </vip>
+    <vip uuid="6ac99e50-5e82-43b9-ad47-b6d1c6eeffad">
+      <interface>opt3</interface>
+      <mode>ipalias</mode>
+      <subnet>fd86:f646:b304:46::4</subnet>
       <subnet_bits>64</subnet_bits>
       <gateway/>
       <noexpand>0</noexpand>
