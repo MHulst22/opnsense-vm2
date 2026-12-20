@@ -2469,7 +2469,7 @@ FhC85ZFWvO3yOKeMfjReAAAAAAECAwQF&#13;
             <destination_not>1</destination_not>
             <destination_port/>
             <divert-to/>
-            <gateway>GWG_VPN_WAN_v6</gateway>
+            <gateway/>
             <replyto/>
             <disablereplyto>0</disablereplyto>
             <log>0</log>
@@ -2505,7 +2505,7 @@ FhC85ZFWvO3yOKeMfjReAAAAAAECAwQF&#13;
             <shaper1/>
             <shaper2/>
             <description>Allow access to internet only (v6)</description>
-            <audit>eyJjcmVhdGVkIjp7InVzZXJuYW1lIjoibWFyY2VsQDE3Mi4xNy41MC4xMDEiLCJ0aW1lIjoiMTc5MjY1ODQyMS4wMCIsImRlc2NyaXB0aW9uIjoiXC9hcGlcL2FwaS5waHAgbWFkZSBjaGFuZ2VzIn0sInVwZGF0ZWQiOnsidXNlcm5hbWUiOiJtYXJjZWxAMTcyLjE3LjEwLjEyIiwidGltZSI6IjE3OTc3NzAyNzAuOTEiLCJkZXNjcmlwdGlvbiI6IlwvYXBpXC9hcGkucGhwIG1hZGUgY2hhbmdlcyJ9LCJ1c2VyZGF0YSI6eyJub3RlIjoiIn19</audit>
+            <audit>eyJjcmVhdGVkIjp7InVzZXJuYW1lIjoibWFyY2VsQDE3Mi4xNy41MC4xMDEiLCJ0aW1lIjoiMTc5MjY1ODQyMS4wMCIsImRlc2NyaXB0aW9uIjoiXC9hcGlcL2FwaS5waHAgbWFkZSBjaGFuZ2VzIn0sInVwZGF0ZWQiOnsidXNlcm5hbWUiOiJtYXJjZWxAMTcyLjE3LjUwLjExMyIsInRpbWUiOiIxNzk3Nzc2MDEzLjMwIiwiZGVzY3JpcHRpb24iOiJcL2FwaVwvYXBpLnBocCBtYWRlIGNoYW5nZXMifSwidXNlcmRhdGEiOnsibm90ZSI6IiJ9fQ==</audit>
           </rule>
           <rule uuid="f5469ecc-8d62-4410-a45b-685211177eae">
             <enabled>1</enabled>
@@ -2530,7 +2530,7 @@ FhC85ZFWvO3yOKeMfjReAAAAAAECAwQF&#13;
             <destination_not>1</destination_not>
             <destination_port/>
             <divert-to/>
-            <gateway>GWG_VPN_WAN_v4</gateway>
+            <gateway/>
             <replyto/>
             <disablereplyto>0</disablereplyto>
             <log>0</log>
@@ -2566,7 +2566,7 @@ FhC85ZFWvO3yOKeMfjReAAAAAAECAwQF&#13;
             <shaper1/>
             <shaper2/>
             <description>Allow access to internet only (v4)</description>
-            <audit>eyJjcmVhdGVkIjp7InVzZXJuYW1lIjoibWFyY2VsQDE3Mi4xNy41MC4xMDEiLCJ0aW1lIjoiMTc5MTU1MzgzOC40NyIsImRlc2NyaXB0aW9uIjoiXC9hcGlcL2FwaS5waHAgbWFkZSBjaGFuZ2VzIn0sInVwZGF0ZWQiOnsidXNlcm5hbWUiOiJtYXJjZWxAMTcyLjE3LjEwLjEyIiwidGltZSI6IjE3OTc3NzAyODAuNDkiLCJkZXNjcmlwdGlvbiI6IlwvYXBpXC9hcGkucGhwIG1hZGUgY2hhbmdlcyJ9LCJ1c2VyZGF0YSI6eyJub3RlIjoiIn19</audit>
+            <audit>eyJjcmVhdGVkIjp7InVzZXJuYW1lIjoibWFyY2VsQDE3Mi4xNy41MC4xMDEiLCJ0aW1lIjoiMTc5MTU1MzgzOC40NyIsImRlc2NyaXB0aW9uIjoiXC9hcGlcL2FwaS5waHAgbWFkZSBjaGFuZ2VzIn0sInVwZGF0ZWQiOnsidXNlcm5hbWUiOiJtYXJjZWxAMTcyLjE3LjUwLjExMyIsInRpbWUiOiIxNzk3Nzc2MDIyLjk1IiwiZGVzY3JpcHRpb24iOiJcL2FwaVwvYXBpLnBocCBtYWRlIGNoYW5nZXMifSwidXNlcmRhdGEiOnsibm90ZSI6IiJ9fQ==</audit>
           </rule>
           <rule uuid="dc12efab-c8bb-4e12-ae6e-c7d71ad2d0d1">
             <enabled>1</enabled>
@@ -9150,7 +9150,7 @@ jellyfin.celyn.net
   <revision>
     <username>(root)@172.17.202.3</username>
     <description>Merged system,cert,ca,crl,virtualip,staticroutes,gateways,OPNsense,sysctl,ntpd,ifgroups,filter,schedules,aliases,nat,unbound config sections from XMLRPC client.</description>
-    <time>1797775201.15</time>
+    <time>1797777001.36</time>
   </revision>
   <hasync version="1.0.2" persisted_at="1792880336.84" description="HA sync">
     <disablepreempt>0</disablepreempt>
@@ -9175,27 +9175,10 @@ jellyfin.celyn.net
   <gres version="1.0.0" persisted_at="1791568780.43" description="GRE devices"/>
   <laggs version="1.0.0" persisted_at="1791568780.48" description="LAGG devices"/>
   <virtualip version="1.0.1" persisted_at="1795777783.97" description="Virtual IP configuration">
-    <vip uuid="c544aa72-7029-45ab-8bce-6723f08ccd8c">
-      <interface>lan</interface>
+    <vip uuid="6ac99e50-5e82-43b9-ad47-b6d1c6eeffad">
+      <interface>opt3</interface>
       <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:a::4</subnet>
-      <subnet_bits>64</subnet_bits>
-      <gateway/>
-      <noexpand>0</noexpand>
-      <nobind>0</nobind>
-      <password/>
-      <vhid/>
-      <advbase>1</advbase>
-      <advskew>0</advskew>
-      <peer/>
-      <peer6/>
-      <nosync>0</nosync>
-      <descr>ULA Alias</descr>
-    </vip>
-    <vip uuid="b634ed89-2a20-4634-85f8-0c77844d36e6">
-      <interface>opt1</interface>
-      <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:32::4</subnet>
+      <subnet>fd86:f646:b304:46::4</subnet>
       <subnet_bits>64</subnet_bits>
       <gateway/>
       <noexpand>0</noexpand>
@@ -9226,10 +9209,27 @@ jellyfin.celyn.net
       <nosync>0</nosync>
       <descr>ULA Alias</descr>
     </vip>
-    <vip uuid="6ac99e50-5e82-43b9-ad47-b6d1c6eeffad">
-      <interface>opt3</interface>
+    <vip uuid="b634ed89-2a20-4634-85f8-0c77844d36e6">
+      <interface>opt1</interface>
       <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:46::4</subnet>
+      <subnet>fd86:f646:b304:32::4</subnet>
+      <subnet_bits>64</subnet_bits>
+      <gateway/>
+      <noexpand>0</noexpand>
+      <nobind>0</nobind>
+      <password/>
+      <vhid/>
+      <advbase>1</advbase>
+      <advskew>0</advskew>
+      <peer/>
+      <peer6/>
+      <nosync>0</nosync>
+      <descr>ULA Alias</descr>
+    </vip>
+    <vip uuid="c544aa72-7029-45ab-8bce-6723f08ccd8c">
+      <interface>lan</interface>
+      <mode>ipalias</mode>
+      <subnet>fd86:f646:b304:a::4</subnet>
       <subnet_bits>64</subnet_bits>
       <gateway/>
       <noexpand>0</noexpand>
