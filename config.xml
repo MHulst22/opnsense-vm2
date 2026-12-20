@@ -7722,34 +7722,7 @@ jellyfin.celyn.net
         <AdvCurHopLimit>64</AdvCurHopLimit>
       </entries>
     </radvd>
-    <Gateways version="1.0.0" persisted_at="1793573117.42" description="Gateways configuration">
-      <gateway_item uuid="3b9fbfa1-5d24-40ce-b74a-d183befc1031">
-        <disabled>0</disabled>
-        <name>WAN_DHCP6</name>
-        <descr>Interface WAN_DHCP6 Gateway</descr>
-        <interface>wan</interface>
-        <ipprotocol>inet6</ipprotocol>
-        <gateway/>
-        <defaultgw>0</defaultgw>
-        <fargw>0</fargw>
-        <monitor_disable>1</monitor_disable>
-        <monitor_noroute>0</monitor_noroute>
-        <monitor_killstates>0</monitor_killstates>
-        <monitor_killstates_priority>0</monitor_killstates_priority>
-        <monitor/>
-        <force_down>0</force_down>
-        <nosync>0</nosync>
-        <priority>10</priority>
-        <weight>1</weight>
-        <latencylow/>
-        <latencyhigh/>
-        <losslow/>
-        <losshigh/>
-        <interval/>
-        <time_period/>
-        <loss_interval/>
-        <data_length/>
-      </gateway_item>
+    <Gateways version="1.0.0" persisted_at="1797462834.64" description="Gateways configuration">
       <gateway_item uuid="a14d3923-05ed-4128-ab57-b7df04af04d0">
         <disabled>0</disabled>
         <name>GW_ACTIVE_FW</name>
@@ -7777,13 +7750,13 @@ jellyfin.celyn.net
         <loss_interval/>
         <data_length/>
       </gateway_item>
-      <gateway_item uuid="7b96f32c-fce9-4959-8301-08fd25a7612d">
+      <gateway_item uuid="22d0d9e7-06bc-4025-aca2-ec21af08948b">
         <disabled>0</disabled>
-        <name>GW_ACTIVE_FW_V6</name>
+        <name>GW_PROTON_VPN_NL_V6</name>
         <descr/>
         <interface>lan</interface>
         <ipprotocol>inet6</ipprotocol>
-        <gateway>fe80::1</gateway>
+        <gateway>2a02:a451:f891:a::f:d</gateway>
         <defaultgw>0</defaultgw>
         <fargw>0</fargw>
         <monitor_disable>1</monitor_disable>
@@ -7804,13 +7777,13 @@ jellyfin.celyn.net
         <loss_interval/>
         <data_length/>
       </gateway_item>
-      <gateway_item uuid="e41899c2-a156-4cb2-89a9-f71c42467b6e">
+      <gateway_item uuid="0ba3eac1-9fb3-4faa-8375-63299a881b78">
         <disabled>0</disabled>
-        <name>WAN_PPPOE</name>
-        <descr>Interface WAN_PPPOE Gateway</descr>
-        <interface>wan</interface>
+        <name>GW_PROTON_VPN_NL_V4</name>
+        <descr/>
+        <interface>lan</interface>
         <ipprotocol>inet</ipprotocol>
-        <gateway/>
+        <gateway>172.17.10.13</gateway>
         <defaultgw>0</defaultgw>
         <fargw>0</fargw>
         <monitor_disable>1</monitor_disable>
@@ -7820,7 +7793,7 @@ jellyfin.celyn.net
         <monitor/>
         <force_down>0</force_down>
         <nosync>0</nosync>
-        <priority>10</priority>
+        <priority>255</priority>
         <weight>1</weight>
         <latencylow/>
         <latencyhigh/>
@@ -9095,8 +9068,8 @@ jellyfin.celyn.net
   </OPNsense>
   <revision>
     <username>(root)@172.17.202.3</username>
-    <description>Merged system,cert,ca,crl,virtualip,sysctl,OPNsense,ntpd,ifgroups,filter,schedules,aliases,nat,unbound config sections from XMLRPC client.</description>
-    <time>1797766201.22</time>
+    <description>Merged system,cert,ca,crl,virtualip,staticroutes,gateways,OPNsense,sysctl,ntpd,ifgroups,filter,schedules,aliases,nat,unbound config sections from XMLRPC client.</description>
+    <time>1797768001.15</time>
   </revision>
   <hasync version="1.0.2" persisted_at="1792880336.84" description="HA sync">
     <disablepreempt>0</disablepreempt>
@@ -9121,27 +9094,10 @@ jellyfin.celyn.net
   <gres version="1.0.0" persisted_at="1791568780.43" description="GRE devices"/>
   <laggs version="1.0.0" persisted_at="1791568780.48" description="LAGG devices"/>
   <virtualip version="1.0.1" persisted_at="1795777783.97" description="Virtual IP configuration">
-    <vip uuid="c544aa72-7029-45ab-8bce-6723f08ccd8c">
-      <interface>lan</interface>
+    <vip uuid="6ac99e50-5e82-43b9-ad47-b6d1c6eeffad">
+      <interface>opt3</interface>
       <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:a::4</subnet>
-      <subnet_bits>64</subnet_bits>
-      <gateway/>
-      <noexpand>0</noexpand>
-      <nobind>0</nobind>
-      <password/>
-      <vhid/>
-      <advbase>1</advbase>
-      <advskew>0</advskew>
-      <peer/>
-      <peer6/>
-      <nosync>0</nosync>
-      <descr>ULA Alias</descr>
-    </vip>
-    <vip uuid="b634ed89-2a20-4634-85f8-0c77844d36e6">
-      <interface>opt1</interface>
-      <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:32::4</subnet>
+      <subnet>fd86:f646:b304:46::4</subnet>
       <subnet_bits>64</subnet_bits>
       <gateway/>
       <noexpand>0</noexpand>
@@ -9172,10 +9128,27 @@ jellyfin.celyn.net
       <nosync>0</nosync>
       <descr>ULA Alias</descr>
     </vip>
-    <vip uuid="6ac99e50-5e82-43b9-ad47-b6d1c6eeffad">
-      <interface>opt3</interface>
+    <vip uuid="b634ed89-2a20-4634-85f8-0c77844d36e6">
+      <interface>opt1</interface>
       <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:46::4</subnet>
+      <subnet>fd86:f646:b304:32::4</subnet>
+      <subnet_bits>64</subnet_bits>
+      <gateway/>
+      <noexpand>0</noexpand>
+      <nobind>0</nobind>
+      <password/>
+      <vhid/>
+      <advbase>1</advbase>
+      <advskew>0</advskew>
+      <peer/>
+      <peer6/>
+      <nosync>0</nosync>
+      <descr>ULA Alias</descr>
+    </vip>
+    <vip uuid="c544aa72-7029-45ab-8bce-6723f08ccd8c">
+      <interface>lan</interface>
+      <mode>ipalias</mode>
+      <subnet>fd86:f646:b304:a::4</subnet>
       <subnet_bits>64</subnet_bits>
       <gateway/>
       <noexpand>0</noexpand>
@@ -9457,4 +9430,5 @@ jellyfin.celyn.net
     <caref/>
   </ca>
   <crl/>
+  <gateways/>
 </opnsense>
