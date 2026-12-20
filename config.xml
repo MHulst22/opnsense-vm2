@@ -2713,7 +2713,7 @@ FhC85ZFWvO3yOKeMfjReAAAAAAECAwQF&#13;
             <destination_not>1</destination_not>
             <destination_port/>
             <divert-to/>
-            <gateway/>
+            <gateway>GW_PROTON_VPN_NL_V6</gateway>
             <replyto/>
             <disablereplyto>0</disablereplyto>
             <log>0</log>
@@ -2749,7 +2749,7 @@ FhC85ZFWvO3yOKeMfjReAAAAAAECAwQF&#13;
             <shaper1/>
             <shaper2/>
             <description>Default route for IPv6 traffic</description>
-            <audit>eyJjcmVhdGVkIjp7InVzZXJuYW1lIjoibWFyY2VsQDE3Mi4xNy41MC4xMDEiLCJ0aW1lIjoiMTc5MTYyMzIzNS4xMCIsImRlc2NyaXB0aW9uIjoiXC9hcGlcL2FwaS5waHAgbWFkZSBjaGFuZ2VzIn0sInVwZGF0ZWQiOnsidXNlcm5hbWUiOiJtYXJjZWxAMTcyLjE3LjUwLjEwMSIsInRpbWUiOiIxNzkxNjIzMjM1LjEwIiwiZGVzY3JpcHRpb24iOiJcL2FwaVwvYXBpLnBocCBtYWRlIGNoYW5nZXMifSwidXNlcmRhdGEiOnsibm90ZSI6IiJ9fQ==</audit>
+            <audit>eyJjcmVhdGVkIjp7InVzZXJuYW1lIjoibWFyY2VsQDE3Mi4xNy41MC4xMDEiLCJ0aW1lIjoiMTc5MTYyMzIzNS4xMCIsImRlc2NyaXB0aW9uIjoiXC9hcGlcL2FwaS5waHAgbWFkZSBjaGFuZ2VzIn0sInVwZGF0ZWQiOnsidXNlcm5hbWUiOiJtYXJjZWxAMTcyLjE3LjEwLjEyIiwidGltZSI6IjE3OTc3Njg0NjguNjEiLCJkZXNjcmlwdGlvbiI6IlwvYXBpXC9hcGkucGhwIG1hZGUgY2hhbmdlcyJ9LCJ1c2VyZGF0YSI6eyJub3RlIjoiIn19</audit>
           </rule>
           <rule uuid="d6f7cb2f-eab9-436d-8fdd-5d39dc95e87b">
             <enabled>1</enabled>
@@ -2774,7 +2774,7 @@ FhC85ZFWvO3yOKeMfjReAAAAAAECAwQF&#13;
             <destination_not>1</destination_not>
             <destination_port/>
             <divert-to/>
-            <gateway/>
+            <gateway>GW_PROTON_VPN_NL_V4</gateway>
             <replyto/>
             <disablereplyto>0</disablereplyto>
             <log>0</log>
@@ -2810,7 +2810,7 @@ FhC85ZFWvO3yOKeMfjReAAAAAAECAwQF&#13;
             <shaper1/>
             <shaper2/>
             <description>Allow access to internet only (v4)</description>
-            <audit>eyJjcmVhdGVkIjp7InVzZXJuYW1lIjoibWFyY2VsQDE3Mi4xNy41MC4xMDEiLCJ0aW1lIjoiMTc5MTYyMzMxMS43MyIsImRlc2NyaXB0aW9uIjoiXC9hcGlcL2FwaS5waHAgbWFkZSBjaGFuZ2VzIn0sInVwZGF0ZWQiOnsidXNlcm5hbWUiOiJtYXJjZWxAMTcyLjE3LjUwLjEwMSIsInRpbWUiOiIxNzkxNjIzMzExLjczIiwiZGVzY3JpcHRpb24iOiJcL2FwaVwvYXBpLnBocCBtYWRlIGNoYW5nZXMifSwidXNlcmRhdGEiOnsibm90ZSI6IiJ9fQ==</audit>
+            <audit>eyJjcmVhdGVkIjp7InVzZXJuYW1lIjoibWFyY2VsQDE3Mi4xNy41MC4xMDEiLCJ0aW1lIjoiMTc5MTYyMzMxMS43MyIsImRlc2NyaXB0aW9uIjoiXC9hcGlcL2FwaS5waHAgbWFkZSBjaGFuZ2VzIn0sInVwZGF0ZWQiOnsidXNlcm5hbWUiOiJtYXJjZWxAMTcyLjE3LjEwLjEyIiwidGltZSI6IjE3OTc3Njg0NzcuMTciLCJkZXNjcmlwdGlvbiI6IlwvYXBpXC9hcGkucGhwIG1hZGUgY2hhbmdlcyJ9LCJ1c2VyZGF0YSI6eyJub3RlIjoiIn19</audit>
           </rule>
           <rule uuid="5a56fc7b-e962-4f39-96dd-6e555eb3d3f5">
             <enabled>1</enabled>
@@ -7722,7 +7722,7 @@ jellyfin.celyn.net
         <AdvCurHopLimit>64</AdvCurHopLimit>
       </entries>
     </radvd>
-    <Gateways version="1.0.0" persisted_at="1797768273.90" description="Gateways configuration">
+    <Gateways version="1.0.0" persisted_at="1797769766.24" description="Gateways configuration">
       <gateway_item uuid="a14d3923-05ed-4128-ab57-b7df04af04d0">
         <disabled>0</disabled>
         <name>GW_ACTIVE_FW</name>
@@ -7730,6 +7730,33 @@ jellyfin.celyn.net
         <interface>lan</interface>
         <ipprotocol>inet</ipprotocol>
         <gateway>172.17.10.3</gateway>
+        <defaultgw>0</defaultgw>
+        <fargw>0</fargw>
+        <monitor_disable>1</monitor_disable>
+        <monitor_noroute>0</monitor_noroute>
+        <monitor_killstates>0</monitor_killstates>
+        <monitor_killstates_priority>0</monitor_killstates_priority>
+        <monitor/>
+        <force_down>0</force_down>
+        <nosync>1</nosync>
+        <priority>200</priority>
+        <weight>1</weight>
+        <latencylow/>
+        <latencyhigh/>
+        <losslow/>
+        <losshigh/>
+        <interval/>
+        <time_period/>
+        <loss_interval/>
+        <data_length/>
+      </gateway_item>
+      <gateway_item uuid="bf98b6f4-032f-4c99-93f6-d6c0b64b01f7">
+        <disabled>0</disabled>
+        <name>GW_ACTIVE_FW_V6</name>
+        <descr/>
+        <interface>lan</interface>
+        <ipprotocol>inet6</ipprotocol>
+        <gateway>fe80::1</gateway>
         <defaultgw>0</defaultgw>
         <fargw>0</fargw>
         <monitor_disable>1</monitor_disable>
@@ -7804,13 +7831,13 @@ jellyfin.celyn.net
         <loss_interval/>
         <data_length/>
       </gateway_item>
-      <gateway_item uuid="bf98b6f4-032f-4c99-93f6-d6c0b64b01f7">
+      <gateway_item uuid="e1f95566-c742-4b96-ae57-2da11e670614">
         <disabled>0</disabled>
-        <name>GW_ACTIVE_FW_V6</name>
+        <name>GW_PROTON_VPN_US_V4</name>
         <descr/>
         <interface>lan</interface>
-        <ipprotocol>inet6</ipprotocol>
-        <gateway>fe80::1</gateway>
+        <ipprotocol>inet</ipprotocol>
+        <gateway>172.17.10.14</gateway>
         <defaultgw>0</defaultgw>
         <fargw>0</fargw>
         <monitor_disable>1</monitor_disable>
@@ -7819,8 +7846,35 @@ jellyfin.celyn.net
         <monitor_killstates_priority>0</monitor_killstates_priority>
         <monitor/>
         <force_down>0</force_down>
-        <nosync>1</nosync>
-        <priority>200</priority>
+        <nosync>0</nosync>
+        <priority>255</priority>
+        <weight>1</weight>
+        <latencylow/>
+        <latencyhigh/>
+        <losslow/>
+        <losshigh/>
+        <interval/>
+        <time_period/>
+        <loss_interval/>
+        <data_length/>
+      </gateway_item>
+      <gateway_item uuid="0960b298-89ed-4c6b-9e37-7f3dce980919">
+        <disabled>0</disabled>
+        <name>GW_PROTON_VPN_US_V6</name>
+        <descr/>
+        <interface>lan</interface>
+        <ipprotocol>inet6</ipprotocol>
+        <gateway>2a02:a451:f891:a::f:e</gateway>
+        <defaultgw>0</defaultgw>
+        <fargw>0</fargw>
+        <monitor_disable>1</monitor_disable>
+        <monitor_noroute>0</monitor_noroute>
+        <monitor_killstates>0</monitor_killstates>
+        <monitor_killstates_priority>0</monitor_killstates_priority>
+        <monitor/>
+        <force_down>0</force_down>
+        <nosync>0</nosync>
+        <priority>255</priority>
         <weight>1</weight>
         <latencylow/>
         <latencyhigh/>
@@ -9094,9 +9148,9 @@ jellyfin.celyn.net
     </netsnmp>
   </OPNsense>
   <revision>
-    <username>marcel@172.17.10.12</username>
-    <description>/api/routing/settings/add_gateway/ made changes</description>
-    <time>1797768273.90</time>
+    <username>(root)@172.17.202.3</username>
+    <description>Merged system,cert,ca,crl,virtualip,staticroutes,gateways,OPNsense,sysctl,ntpd,ifgroups,filter,schedules,aliases,nat,unbound config sections from XMLRPC client.</description>
+    <time>1797769801.14</time>
   </revision>
   <hasync version="1.0.2" persisted_at="1792880336.84" description="HA sync">
     <disablepreempt>0</disablepreempt>
@@ -9121,27 +9175,10 @@ jellyfin.celyn.net
   <gres version="1.0.0" persisted_at="1791568780.43" description="GRE devices"/>
   <laggs version="1.0.0" persisted_at="1791568780.48" description="LAGG devices"/>
   <virtualip version="1.0.1" persisted_at="1795777783.97" description="Virtual IP configuration">
-    <vip uuid="c544aa72-7029-45ab-8bce-6723f08ccd8c">
-      <interface>lan</interface>
+    <vip uuid="6ac99e50-5e82-43b9-ad47-b6d1c6eeffad">
+      <interface>opt3</interface>
       <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:a::4</subnet>
-      <subnet_bits>64</subnet_bits>
-      <gateway/>
-      <noexpand>0</noexpand>
-      <nobind>0</nobind>
-      <password/>
-      <vhid/>
-      <advbase>1</advbase>
-      <advskew>0</advskew>
-      <peer/>
-      <peer6/>
-      <nosync>0</nosync>
-      <descr>ULA Alias</descr>
-    </vip>
-    <vip uuid="b634ed89-2a20-4634-85f8-0c77844d36e6">
-      <interface>opt1</interface>
-      <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:32::4</subnet>
+      <subnet>fd86:f646:b304:46::4</subnet>
       <subnet_bits>64</subnet_bits>
       <gateway/>
       <noexpand>0</noexpand>
@@ -9172,10 +9209,27 @@ jellyfin.celyn.net
       <nosync>0</nosync>
       <descr>ULA Alias</descr>
     </vip>
-    <vip uuid="6ac99e50-5e82-43b9-ad47-b6d1c6eeffad">
-      <interface>opt3</interface>
+    <vip uuid="b634ed89-2a20-4634-85f8-0c77844d36e6">
+      <interface>opt1</interface>
       <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:46::4</subnet>
+      <subnet>fd86:f646:b304:32::4</subnet>
+      <subnet_bits>64</subnet_bits>
+      <gateway/>
+      <noexpand>0</noexpand>
+      <nobind>0</nobind>
+      <password/>
+      <vhid/>
+      <advbase>1</advbase>
+      <advskew>0</advskew>
+      <peer/>
+      <peer6/>
+      <nosync>0</nosync>
+      <descr>ULA Alias</descr>
+    </vip>
+    <vip uuid="c544aa72-7029-45ab-8bce-6723f08ccd8c">
+      <interface>lan</interface>
+      <mode>ipalias</mode>
+      <subnet>fd86:f646:b304:a::4</subnet>
       <subnet_bits>64</subnet_bits>
       <gateway/>
       <noexpand>0</noexpand>
