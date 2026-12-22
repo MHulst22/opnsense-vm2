@@ -1360,11 +1360,11 @@ FhC85ZFWvO3yOKeMfjReAAAAAAECAwQF&#13;
             <received-on-not>0</received-on-not>
             <received-on/>
             <direction>in</direction>
-            <ipprotocol>inet6</ipprotocol>
+            <ipprotocol>inet46</ipprotocol>
             <protocol>any</protocol>
             <icmptype/>
             <icmp6type/>
-            <source_net>URLT_SPAMHAUS_DROPv6_LIST</source_net>
+            <source_net>HOST_INET_DROPLISTS</source_net>
             <source_not>0</source_not>
             <source_port/>
             <destination_net>any</destination_net>
@@ -1406,8 +1406,8 @@ FhC85ZFWvO3yOKeMfjReAAAAAAECAwQF&#13;
             <tos/>
             <shaper1/>
             <shaper2/>
-            <description>Drop IPs from Spamhaus DROPv6 list (IPv6)</description>
-            <audit/>
+            <description>Drop IPs from Spamhaus and Qfeed lists</description>
+            <audit>eyJjcmVhdGVkIjp7InVzZXJuYW1lIjoibWFyY2VsQDE3Mi4xNy4xMC4xMiIsInRpbWUiOiIxNzk3OTYzMzM4LjMyIiwiZGVzY3JpcHRpb24iOiJcL2FwaVwvYXBpLnBocCBtYWRlIGNoYW5nZXMifSwidXBkYXRlZCI6eyJ1c2VybmFtZSI6Im1hcmNlbEAxNzIuMTcuMTAuMTIiLCJ0aW1lIjoiMTc5Nzk2MzQ0Ny4zOCIsImRlc2NyaXB0aW9uIjoiXC9hcGlcL2FwaS5waHAgbWFkZSBjaGFuZ2VzIn0sInVzZXJkYXRhIjp7Im5vdGUiOiIifX0=</audit>
           </rule>
           <rule uuid="388acc39-765c-4376-9935-91a6f308404e">
             <enabled>1</enabled>
@@ -1421,14 +1421,14 @@ FhC85ZFWvO3yOKeMfjReAAAAAAECAwQF&#13;
             <received-on-not>0</received-on-not>
             <received-on/>
             <direction>in</direction>
-            <ipprotocol>inet6</ipprotocol>
+            <ipprotocol>inet46</ipprotocol>
             <protocol>any</protocol>
             <icmptype/>
             <icmp6type/>
             <source_net>any</source_net>
             <source_not>0</source_not>
             <source_port/>
-            <destination_net>URLT_SPAMHAUS_DROPv6_LIST</destination_net>
+            <destination_net>HOST_INET_DROPLISTS</destination_net>
             <destination_not>0</destination_not>
             <destination_port/>
             <divert-to/>
@@ -1467,130 +1467,8 @@ FhC85ZFWvO3yOKeMfjReAAAAAAECAwQF&#13;
             <tos/>
             <shaper1/>
             <shaper2/>
-            <description>Drop to Spamhaus DROPv6 list IPs (IPv6)</description>
-            <audit/>
-          </rule>
-          <rule uuid="6a908f5d-12fa-4103-8a3f-4318ef65bcb1">
-            <enabled>1</enabled>
-            <statetype>keep</statetype>
-            <state-policy/>
-            <sequence>21</sequence>
-            <action>block</action>
-            <quick>1</quick>
-            <interfacenot>0</interfacenot>
-            <interface/>
-            <received-on-not>0</received-on-not>
-            <received-on/>
-            <direction>in</direction>
-            <ipprotocol>inet</ipprotocol>
-            <protocol>any</protocol>
-            <icmptype/>
-            <icmp6type/>
-            <source_net>URLT_SPAMHAUS_DROP_LIST</source_net>
-            <source_not>0</source_not>
-            <source_port/>
-            <destination_net>any</destination_net>
-            <destination_not>0</destination_not>
-            <destination_port/>
-            <divert-to/>
-            <gateway/>
-            <replyto/>
-            <disablereplyto>0</disablereplyto>
-            <log>0</log>
-            <allowopts>0</allowopts>
-            <nosync>0</nosync>
-            <nopfsync>0</nopfsync>
-            <statetimeout/>
-            <udp-first/>
-            <udp-multiple/>
-            <udp-single/>
-            <max-src-nodes/>
-            <max-src-states/>
-            <max-src-conn/>
-            <max/>
-            <max-src-conn-rate/>
-            <max-src-conn-rates/>
-            <max-pkt-rate-number/>
-            <max-pkt-rate-seconds/>
-            <overload/>
-            <adaptivestart/>
-            <adaptiveend/>
-            <prio/>
-            <set-prio/>
-            <set-prio-low/>
-            <tag/>
-            <tagged/>
-            <tcpflags1/>
-            <tcpflags2/>
-            <tcpflags_any>0</tcpflags_any>
-            <categories/>
-            <sched/>
-            <tos/>
-            <shaper1/>
-            <shaper2/>
-            <description>Drop IPs from Spamhaus DROP list (IPv4)</description>
-            <audit/>
-          </rule>
-          <rule uuid="8a080aa4-2dbb-4802-9ba9-67d467bcdf21">
-            <enabled>1</enabled>
-            <statetype>keep</statetype>
-            <state-policy/>
-            <sequence>31</sequence>
-            <action>block</action>
-            <quick>1</quick>
-            <interfacenot>0</interfacenot>
-            <interface/>
-            <received-on-not>0</received-on-not>
-            <received-on/>
-            <direction>in</direction>
-            <ipprotocol>inet</ipprotocol>
-            <protocol>any</protocol>
-            <icmptype/>
-            <icmp6type/>
-            <source_net>any</source_net>
-            <source_not>0</source_not>
-            <source_port/>
-            <destination_net>URLT_SPAMHAUS_DROP_LIST</destination_net>
-            <destination_not>0</destination_not>
-            <destination_port/>
-            <divert-to/>
-            <gateway/>
-            <replyto/>
-            <disablereplyto>0</disablereplyto>
-            <log>0</log>
-            <allowopts>0</allowopts>
-            <nosync>0</nosync>
-            <nopfsync>0</nopfsync>
-            <statetimeout/>
-            <udp-first/>
-            <udp-multiple/>
-            <udp-single/>
-            <max-src-nodes/>
-            <max-src-states/>
-            <max-src-conn/>
-            <max/>
-            <max-src-conn-rate/>
-            <max-src-conn-rates/>
-            <max-pkt-rate-number/>
-            <max-pkt-rate-seconds/>
-            <overload/>
-            <adaptivestart/>
-            <adaptiveend/>
-            <prio/>
-            <set-prio/>
-            <set-prio-low/>
-            <tag/>
-            <tagged/>
-            <tcpflags1/>
-            <tcpflags2/>
-            <tcpflags_any>0</tcpflags_any>
-            <categories/>
-            <sched/>
-            <tos/>
-            <shaper1/>
-            <shaper2/>
-            <description>Drop  to Spamhaus DROP list  IPs (IPv4)</description>
-            <audit/>
+            <description>Drop IPs from Spamhaus and Qfeed lists</description>
+            <audit>eyJjcmVhdGVkIjp7InVzZXJuYW1lIjoibWFyY2VsQDE3Mi4xNy4xMC4xMiIsInRpbWUiOiIxNzk3OTYzMzY4Ljc4IiwiZGVzY3JpcHRpb24iOiJcL2FwaVwvYXBpLnBocCBtYWRlIGNoYW5nZXMifSwidXBkYXRlZCI6eyJ1c2VybmFtZSI6Im1hcmNlbEAxNzIuMTcuMTAuMTIiLCJ0aW1lIjoiMTc5Nzk2MzQ1NS41MyIsImRlc2NyaXB0aW9uIjoiXC9hcGlcL2FwaS5waHAgbWFkZSBjaGFuZ2VzIn0sInVzZXJkYXRhIjp7Im5vdGUiOiIifX0=</audit>
           </rule>
           <rule uuid="034d2a82-4ddd-43cf-a4c7-f7c81aeb74c4">
             <enabled>1</enabled>
@@ -2139,189 +2017,6 @@ FhC85ZFWvO3yOKeMfjReAAAAAAECAwQF&#13;
             <shaper1/>
             <shaper2/>
             <description>Allow ICMP for HE tunnels</description>
-            <audit/>
-          </rule>
-          <rule uuid="e2072942-fa87-4c51-bdb4-633dbd7884f8">
-            <enabled>0</enabled>
-            <statetype>keep</statetype>
-            <state-policy/>
-            <sequence>501</sequence>
-            <action>pass</action>
-            <quick>1</quick>
-            <interfacenot>0</interfacenot>
-            <interface>wan</interface>
-            <received-on-not>0</received-on-not>
-            <received-on/>
-            <direction>in</direction>
-            <ipprotocol>inet</ipprotocol>
-            <protocol>TCP/UDP</protocol>
-            <icmptype/>
-            <icmp6type/>
-            <source_net>any</source_net>
-            <source_not>0</source_not>
-            <source_port/>
-            <destination_net>any</destination_net>
-            <destination_not>0</destination_not>
-            <destination_port>1194</destination_port>
-            <divert-to/>
-            <gateway/>
-            <replyto/>
-            <disablereplyto>0</disablereplyto>
-            <log>0</log>
-            <allowopts>0</allowopts>
-            <nosync>0</nosync>
-            <nopfsync>0</nopfsync>
-            <statetimeout/>
-            <udp-first/>
-            <udp-multiple/>
-            <udp-single/>
-            <max-src-nodes/>
-            <max-src-states/>
-            <max-src-conn/>
-            <max/>
-            <max-src-conn-rate/>
-            <max-src-conn-rates/>
-            <max-pkt-rate-number/>
-            <max-pkt-rate-seconds/>
-            <overload/>
-            <adaptivestart/>
-            <adaptiveend/>
-            <prio/>
-            <set-prio/>
-            <set-prio-low/>
-            <tag/>
-            <tagged/>
-            <tcpflags1/>
-            <tcpflags2/>
-            <tcpflags_any>0</tcpflags_any>
-            <categories/>
-            <sched/>
-            <tos/>
-            <shaper1/>
-            <shaper2/>
-            <description>Allow access to OpenVPN</description>
-            <audit/>
-          </rule>
-          <rule uuid="2e8333b6-1280-4f43-89a6-c90959ba66d2">
-            <enabled>0</enabled>
-            <statetype>keep</statetype>
-            <state-policy/>
-            <sequence>551</sequence>
-            <action>pass</action>
-            <quick>1</quick>
-            <interfacenot>0</interfacenot>
-            <interface>wan</interface>
-            <received-on-not>0</received-on-not>
-            <received-on/>
-            <direction>in</direction>
-            <ipprotocol>inet46</ipprotocol>
-            <protocol>UDP</protocol>
-            <icmptype/>
-            <icmp6type/>
-            <source_net>any</source_net>
-            <source_not>0</source_not>
-            <source_port/>
-            <destination_net>any</destination_net>
-            <destination_not>0</destination_not>
-            <destination_port>PRT_WIREGUARD</destination_port>
-            <divert-to/>
-            <gateway/>
-            <replyto/>
-            <disablereplyto>0</disablereplyto>
-            <log>0</log>
-            <allowopts>0</allowopts>
-            <nosync>0</nosync>
-            <nopfsync>0</nopfsync>
-            <statetimeout/>
-            <udp-first/>
-            <udp-multiple/>
-            <udp-single/>
-            <max-src-nodes/>
-            <max-src-states/>
-            <max-src-conn/>
-            <max/>
-            <max-src-conn-rate/>
-            <max-src-conn-rates/>
-            <max-pkt-rate-number/>
-            <max-pkt-rate-seconds/>
-            <overload/>
-            <adaptivestart/>
-            <adaptiveend/>
-            <prio/>
-            <set-prio/>
-            <set-prio-low/>
-            <tag/>
-            <tagged/>
-            <tcpflags1/>
-            <tcpflags2/>
-            <tcpflags_any>0</tcpflags_any>
-            <categories/>
-            <sched/>
-            <tos/>
-            <shaper1/>
-            <shaper2/>
-            <description>Allow access to Wireguard VPN</description>
-            <audit/>
-          </rule>
-          <rule uuid="c15021eb-8147-4b36-943b-7005fa38bb4c">
-            <enabled>0</enabled>
-            <statetype>keep</statetype>
-            <state-policy/>
-            <sequence>601</sequence>
-            <action>pass</action>
-            <quick>1</quick>
-            <interfacenot>0</interfacenot>
-            <interface>lan</interface>
-            <received-on-not>0</received-on-not>
-            <received-on/>
-            <direction>in</direction>
-            <ipprotocol>inet</ipprotocol>
-            <protocol>TCP/UDP</protocol>
-            <icmptype/>
-            <icmp6type/>
-            <source_net>lan</source_net>
-            <source_not>0</source_not>
-            <source_port/>
-            <destination_net>HOST_INT4_UNIFI</destination_net>
-            <destination_not>0</destination_not>
-            <destination_port/>
-            <divert-to/>
-            <gateway/>
-            <replyto/>
-            <disablereplyto>0</disablereplyto>
-            <log>0</log>
-            <allowopts>0</allowopts>
-            <nosync>0</nosync>
-            <nopfsync>0</nopfsync>
-            <statetimeout/>
-            <udp-first/>
-            <udp-multiple/>
-            <udp-single/>
-            <max-src-nodes/>
-            <max-src-states/>
-            <max-src-conn/>
-            <max/>
-            <max-src-conn-rate/>
-            <max-src-conn-rates/>
-            <max-pkt-rate-number/>
-            <max-pkt-rate-seconds/>
-            <overload/>
-            <adaptivestart/>
-            <adaptiveend/>
-            <prio/>
-            <set-prio/>
-            <set-prio-low/>
-            <tag/>
-            <tagged/>
-            <tcpflags1/>
-            <tcpflags2/>
-            <tcpflags_any>0</tcpflags_any>
-            <categories/>
-            <sched/>
-            <tos/>
-            <shaper1/>
-            <shaper2/>
-            <description>Allow access to Unifi controller from Native VLAN</description>
             <audit/>
           </rule>
           <rule uuid="edf7c4e9-1d8c-4297-bdb5-1776c32a3390">
@@ -4040,7 +3735,7 @@ FhC85ZFWvO3yOKeMfjReAAAAAAECAwQF&#13;
       <Lvtemplate version="1.0.0" persisted_at="1793354908.61" description="Firewall Live View filter templates">
         <templates/>
       </Lvtemplate>
-      <Alias version="1.0.1" persisted_at="1796732641.01" description="Firewall aliases">
+      <Alias version="1.0.1" persisted_at="1797961557.02" description="Firewall aliases">
         <geoip>
           <url>https://download.maxmind.com/app/geoip_download?edition_id=GeoLite2-Country-CSV&amp;license_key=AiYZv2ShOA1oqDm9&amp;suffix=zip</url>
         </geoip>
@@ -4685,13 +4380,13 @@ NW_INT6_PFX_ULA</content>
           <alias uuid="69f4b77e-e864-4801-80bc-550a6c64406a">
             <enabled>1</enabled>
             <name>URLT_SPAMHAUS_DROP_LIST</name>
-            <type>urltable</type>
-            <path_expression/>
+            <type>urljson</type>
+            <path_expression>cidr</path_expression>
             <proto/>
             <interface/>
             <counters>0</counters>
             <updatefreq>1</updatefreq>
-            <content>https://www.spamhaus.org/drop/drop.txt</content>
+            <content>https://www.spamhaus.org/drop/drop_v4.json</content>
             <password/>
             <username/>
             <authtype/>
@@ -4787,13 +4482,13 @@ NW_INT6_PFX_ULA</content>
           <alias uuid="1a15e722-b395-420d-892c-ce0522c4106c">
             <enabled>1</enabled>
             <name>URLT_SPAMHAUS_DROPv6_LIST</name>
-            <type>urltable</type>
-            <path_expression/>
+            <type>urljson</type>
+            <path_expression>cidr</path_expression>
             <proto/>
             <interface/>
             <counters>0</counters>
             <updatefreq>1</updatefreq>
-            <content>https://www.spamhaus.org/drop/dropv6.txt</content>
+            <content>https://www.spamhaus.org/drop/drop_v6.json</content>
             <password/>
             <username/>
             <authtype/>
@@ -6051,6 +5746,25 @@ jellyfin.celyn.net
             <expire/>
             <categories/>
             <description/>
+          </alias>
+          <alias uuid="1145f28a-c34b-4f2e-abde-9ee8dd65a419">
+            <enabled>1</enabled>
+            <name>HOST_INET_DROPLISTS</name>
+            <type>host</type>
+            <path_expression/>
+            <proto/>
+            <interface/>
+            <counters>0</counters>
+            <updatefreq/>
+            <content>URLT_SPAMHAUS_DROP_LIST
+URLT_SPAMHAUS_DROPv6_LIST
+__qfeeds_malware_ip</content>
+            <password/>
+            <username/>
+            <authtype/>
+            <expire/>
+            <categories/>
+            <description>Combined Spamhaus and qfeeds lists </description>
           </alias>
         </aliases>
       </Alias>
@@ -9150,7 +8864,7 @@ jellyfin.celyn.net
   <revision>
     <username>(root)@172.17.202.3</username>
     <description>Merged system,cert,ca,crl,virtualip,staticroutes,gateways,OPNsense,sysctl,ntpd,ifgroups,filter,schedules,aliases,nat,unbound config sections from XMLRPC client.</description>
-    <time>1797883201.22</time>
+    <time>1797967801.20</time>
   </revision>
   <hasync version="1.0.2" persisted_at="1792880336.84" description="HA sync">
     <disablepreempt>0</disablepreempt>
@@ -9175,27 +8889,10 @@ jellyfin.celyn.net
   <gres version="1.0.0" persisted_at="1791568780.43" description="GRE devices"/>
   <laggs version="1.0.0" persisted_at="1791568780.48" description="LAGG devices"/>
   <virtualip version="1.0.1" persisted_at="1795777783.97" description="Virtual IP configuration">
-    <vip uuid="c544aa72-7029-45ab-8bce-6723f08ccd8c">
-      <interface>lan</interface>
+    <vip uuid="6ac99e50-5e82-43b9-ad47-b6d1c6eeffad">
+      <interface>opt3</interface>
       <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:a::4</subnet>
-      <subnet_bits>64</subnet_bits>
-      <gateway/>
-      <noexpand>0</noexpand>
-      <nobind>0</nobind>
-      <password/>
-      <vhid/>
-      <advbase>1</advbase>
-      <advskew>0</advskew>
-      <peer/>
-      <peer6/>
-      <nosync>0</nosync>
-      <descr>ULA Alias</descr>
-    </vip>
-    <vip uuid="b634ed89-2a20-4634-85f8-0c77844d36e6">
-      <interface>opt1</interface>
-      <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:32::4</subnet>
+      <subnet>fd86:f646:b304:46::4</subnet>
       <subnet_bits>64</subnet_bits>
       <gateway/>
       <noexpand>0</noexpand>
@@ -9226,10 +8923,27 @@ jellyfin.celyn.net
       <nosync>0</nosync>
       <descr>ULA Alias</descr>
     </vip>
-    <vip uuid="6ac99e50-5e82-43b9-ad47-b6d1c6eeffad">
-      <interface>opt3</interface>
+    <vip uuid="b634ed89-2a20-4634-85f8-0c77844d36e6">
+      <interface>opt1</interface>
       <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:46::4</subnet>
+      <subnet>fd86:f646:b304:32::4</subnet>
+      <subnet_bits>64</subnet_bits>
+      <gateway/>
+      <noexpand>0</noexpand>
+      <nobind>0</nobind>
+      <password/>
+      <vhid/>
+      <advbase>1</advbase>
+      <advskew>0</advskew>
+      <peer/>
+      <peer6/>
+      <nosync>0</nosync>
+      <descr>ULA Alias</descr>
+    </vip>
+    <vip uuid="c544aa72-7029-45ab-8bce-6723f08ccd8c">
+      <interface>lan</interface>
+      <mode>ipalias</mode>
+      <subnet>fd86:f646:b304:a::4</subnet>
       <subnet_bits>64</subnet_bits>
       <gateway/>
       <noexpand>0</noexpand>
