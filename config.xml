@@ -8859,9 +8859,9 @@ __qfeeds_malware_ip</content>
         </users>
       </user>
     </netsnmp>
-    <QFeedsConnector version="1.0.0" persisted_at="1798030334.78" description="QFeeds connector">
+    <QFeedsConnector version="1.0.0" persisted_at="1798030409.09" description="QFeeds connector">
       <general>
-        <apikey/>
+        <apikey>tip_7dbfb86cb07a8bb2572bf889cf8a2d41</apikey>
         <enable_unbound_bl>0</enable_unbound_bl>
       </general>
       <unbound>
@@ -8873,9 +8873,9 @@ __qfeeds_malware_ip</content>
     </QFeedsConnector>
   </OPNsense>
   <revision>
-    <username>(root)</username>
-    <description>/usr/local/opnsense/scripts/firmware/register.php made changes</description>
-    <time>1798030336.31</time>
+    <username>marcel@172.17.10.12</username>
+    <description>/api/q_feeds/settings/set made changes</description>
+    <time>1798030409.09</time>
   </revision>
   <hasync version="1.0.2" persisted_at="1792880336.84" description="HA sync">
     <disablepreempt>0</disablepreempt>
