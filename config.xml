@@ -7435,7 +7435,7 @@ __qfeeds_malware_ip</content>
         <AdvCurHopLimit>64</AdvCurHopLimit>
       </entries>
     </radvd>
-    <Gateways version="1.0.0" persisted_at="1798028777.70" description="Gateways configuration">
+    <Gateways version="1.0.0" persisted_at="1797769880.96" description="Gateways configuration">
       <gateway_item uuid="a14d3923-05ed-4128-ab57-b7df04af04d0">
         <disabled>0</disabled>
         <name>GW_ACTIVE_FW</name>
@@ -8861,9 +8861,9 @@ __qfeeds_malware_ip</content>
     </netsnmp>
   </OPNsense>
   <revision>
-    <username>marcel@172.17.10.12</username>
-    <description>/api/routing/settings/set_gateway/bf98b6f4-032f-4c99-93f6-d6c0b64b01f7 made changes</description>
-    <time>1798028777.70</time>
+    <username>(root)@172.17.202.3</username>
+    <description>Merged system,cert,ca,crl,virtualip,staticroutes,gateways,OPNsense,sysctl,ntpd,ifgroups,filter,schedules,aliases,nat,unbound config sections from XMLRPC client.</description>
+    <time>1798029001.21</time>
   </revision>
   <hasync version="1.0.2" persisted_at="1792880336.84" description="HA sync">
     <disablepreempt>0</disablepreempt>
@@ -8888,10 +8888,10 @@ __qfeeds_malware_ip</content>
   <gres version="1.0.0" persisted_at="1791568780.43" description="GRE devices"/>
   <laggs version="1.0.0" persisted_at="1791568780.48" description="LAGG devices"/>
   <virtualip version="1.0.1" persisted_at="1798027357.30" description="Virtual IP configuration">
-    <vip uuid="c544aa72-7029-45ab-8bce-6723f08ccd8c">
+    <vip uuid="ef547d7b-dc7b-40b2-b2a7-de11a036fd44">
       <interface>lan</interface>
       <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:a::4</subnet>
+      <subnet>2a02:a451:f891:a::4</subnet>
       <subnet_bits>64</subnet_bits>
       <gateway/>
       <noexpand>0</noexpand>
@@ -8903,12 +8903,12 @@ __qfeeds_malware_ip</content>
       <peer/>
       <peer6/>
       <nosync>0</nosync>
-      <descr>ULA Alias</descr>
+      <descr/>
     </vip>
-    <vip uuid="b634ed89-2a20-4634-85f8-0c77844d36e6">
-      <interface>opt1</interface>
+    <vip uuid="6ac99e50-5e82-43b9-ad47-b6d1c6eeffad">
+      <interface>opt3</interface>
       <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:32::4</subnet>
+      <subnet>fd86:f646:b304:46::4</subnet>
       <subnet_bits>64</subnet_bits>
       <gateway/>
       <noexpand>0</noexpand>
@@ -8939,10 +8939,27 @@ __qfeeds_malware_ip</content>
       <nosync>0</nosync>
       <descr>ULA Alias</descr>
     </vip>
-    <vip uuid="6ac99e50-5e82-43b9-ad47-b6d1c6eeffad">
-      <interface>opt3</interface>
+    <vip uuid="b634ed89-2a20-4634-85f8-0c77844d36e6">
+      <interface>opt1</interface>
       <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:46::4</subnet>
+      <subnet>fd86:f646:b304:32::4</subnet>
+      <subnet_bits>64</subnet_bits>
+      <gateway/>
+      <noexpand>0</noexpand>
+      <nobind>0</nobind>
+      <password/>
+      <vhid/>
+      <advbase>1</advbase>
+      <advskew>0</advskew>
+      <peer/>
+      <peer6/>
+      <nosync>0</nosync>
+      <descr>ULA Alias</descr>
+    </vip>
+    <vip uuid="c544aa72-7029-45ab-8bce-6723f08ccd8c">
+      <interface>lan</interface>
+      <mode>ipalias</mode>
+      <subnet>fd86:f646:b304:a::4</subnet>
       <subnet_bits>64</subnet_bits>
       <gateway/>
       <noexpand>0</noexpand>
@@ -9125,23 +9142,6 @@ __qfeeds_malware_ip</content>
       <peer6/>
       <nosync>0</nosync>
       <descr>CARP IP LAN_MANAGEMENT (v6)</descr>
-    </vip>
-    <vip uuid="ef547d7b-dc7b-40b2-b2a7-de11a036fd44">
-      <interface>lan</interface>
-      <mode>ipalias</mode>
-      <subnet>2a02:a451:f891:a::4</subnet>
-      <subnet_bits>64</subnet_bits>
-      <gateway/>
-      <noexpand>0</noexpand>
-      <nobind>0</nobind>
-      <password/>
-      <vhid/>
-      <advbase>1</advbase>
-      <advskew>0</advskew>
-      <peer/>
-      <peer6/>
-      <nosync>0</nosync>
-      <descr/>
     </vip>
   </virtualip>
   <vlans version="1.0.0" persisted_at="1791570246.34" description="VLAN configuration">
