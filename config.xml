@@ -212,7 +212,6 @@ FhC85ZFWvO3yOKeMfjReAAAAAAECAwQF&#13;
         <password/>
       </git>
     </backup>
-    <dnslocalhost>1</dnslocalhost>
   </system>
   <interfaces>
     <wan>
@@ -8862,9 +8861,9 @@ __qfeeds_malware_ip</content>
     </netsnmp>
   </OPNsense>
   <revision>
-    <username>(root)@172.17.202.3</username>
-    <description>Merged system,cert,ca,crl,virtualip,staticroutes,gateways,OPNsense,sysctl,ntpd,ifgroups,filter,schedules,aliases,nat,unbound config sections from XMLRPC client.</description>
-    <time>1798025401.21</time>
+    <username>marcel@172.17.10.12</username>
+    <description>/system_general.php made changes</description>
+    <time>1798025453.60</time>
   </revision>
   <hasync version="1.0.2" persisted_at="1792880336.84" description="HA sync">
     <disablepreempt>0</disablepreempt>
