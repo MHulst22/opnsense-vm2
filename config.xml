@@ -8859,11 +8859,23 @@ __qfeeds_malware_ip</content>
         </users>
       </user>
     </netsnmp>
+    <QFeedsConnector version="1.0.0" persisted_at="1798030334.78" description="QFeeds connector">
+      <general>
+        <apikey/>
+        <enable_unbound_bl>0</enable_unbound_bl>
+      </general>
+      <unbound>
+        <allowlists/>
+        <source_nets/>
+        <address/>
+        <nxdomain>0</nxdomain>
+      </unbound>
+    </QFeedsConnector>
   </OPNsense>
   <revision>
-    <username>(root)@172.17.202.3</username>
-    <description>Merged system,cert,ca,crl,virtualip,staticroutes,gateways,OPNsense,sysctl,ntpd,ifgroups,filter,schedules,aliases,nat,unbound config sections from XMLRPC client.</description>
-    <time>1798029001.21</time>
+    <username>(root)</username>
+    <description>/usr/local/opnsense/mvc/script/run_migrations.php made changes</description>
+    <time>1798030334.78</time>
   </revision>
   <hasync version="1.0.2" persisted_at="1792880336.84" description="HA sync">
     <disablepreempt>0</disablepreempt>
