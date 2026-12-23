@@ -7435,7 +7435,7 @@ __qfeeds_malware_ip</content>
         <AdvCurHopLimit>64</AdvCurHopLimit>
       </entries>
     </radvd>
-    <Gateways version="1.0.0" persisted_at="1797769880.96" description="Gateways configuration">
+    <Gateways version="1.0.0" persisted_at="1798026416.11" description="Gateways configuration">
       <gateway_item uuid="a14d3923-05ed-4128-ab57-b7df04af04d0">
         <disabled>0</disabled>
         <name>GW_ACTIVE_FW</name>
@@ -7469,7 +7469,7 @@ __qfeeds_malware_ip</content>
         <descr/>
         <interface>lan</interface>
         <ipprotocol>inet6</ipprotocol>
-        <gateway>fe80::1</gateway>
+        <gateway>2a02:a451:f891:a::1</gateway>
         <defaultgw>0</defaultgw>
         <fargw>0</fargw>
         <monitor_disable>1</monitor_disable>
@@ -8862,8 +8862,8 @@ __qfeeds_malware_ip</content>
   </OPNsense>
   <revision>
     <username>marcel@172.17.10.12</username>
-    <description>/system_general.php made changes</description>
-    <time>1798025453.60</time>
+    <description>/api/routing/settings/set_gateway/bf98b6f4-032f-4c99-93f6-d6c0b64b01f7 made changes</description>
+    <time>1798026416.11</time>
   </revision>
   <hasync version="1.0.2" persisted_at="1792880336.84" description="HA sync">
     <disablepreempt>0</disablepreempt>
