@@ -3734,7 +3734,7 @@ FhC85ZFWvO3yOKeMfjReAAAAAAECAwQF&#13;
       <Lvtemplate version="1.0.0" persisted_at="1793354908.61" description="Firewall Live View filter templates">
         <templates/>
       </Lvtemplate>
-      <Alias version="1.0.1" persisted_at="1798030470.50" description="Firewall aliases">
+      <Alias version="1.0.1" persisted_at="1797961557.02" description="Firewall aliases">
         <geoip>
           <url>https://download.maxmind.com/app/geoip_download?edition_id=GeoLite2-Country-CSV&amp;license_key=AiYZv2ShOA1oqDm9&amp;suffix=zip</url>
         </geoip>
@@ -6830,7 +6830,7 @@ __qfeeds_malware_ip</content>
           </peer>
         </ha_peers>
       </dhcp4>
-      <dhcp6 version="1.0.3" persisted_at="1794237314.97" description="Kea DHCPv6 configuration">
+      <dhcp6 version="1.0.3" persisted_at="1798030061.68" description="Kea DHCPv6 configuration">
         <general>
           <enabled>1</enabled>
           <manual_config>0</manual_config>
@@ -6931,6 +6931,36 @@ __qfeeds_malware_ip</content>
             <option/>
             <pools>2a02:a451:f891:46::d:2000-2a02:a451:f891:46::d:23e7</pools>
             <interface>opt3</interface>
+            <dynamic_prefix>0</dynamic_prefix>
+            <ddns_forward_zone/>
+            <ddns_reverse_zone/>
+            <ddns_qualifying_suffix/>
+            <ddns_dns_server/>
+            <ddns_dns_port/>
+            <ddns_domain_key_name/>
+            <ddns_domain_key_secret/>
+            <ddns_domain_key_algorithm/>
+            <ddns_override_no_update>0</ddns_override_no_update>
+            <ddns_override_client_update>0</ddns_override_client_update>
+            <ddns_update_on_renew>0</ddns_update_on_renew>
+            <ddns_conflict_resolution_mode/>
+            <description/>
+          </subnet6>
+          <subnet6 uuid="2ef8af16-5aed-47ac-9d7d-3327e9dcc4e0">
+            <subnet_id>4</subnet_id>
+            <subnet>fd86:f646:b304:32::/64</subnet>
+            <valid_lifetime/>
+            <allocator/>
+            <pd-allocator/>
+            <option_data_autocollect>0</option_data_autocollect>
+            <option_data>
+              <dns_servers/>
+              <domain_search/>
+              <v6_dnr/>
+            </option_data>
+            <option/>
+            <pools>fd86:f646:b304:32::d:2000-fd86:f646:b304:32::d:23e7</pools>
+            <interface>opt1</interface>
             <dynamic_prefix>0</dynamic_prefix>
             <ddns_forward_zone/>
             <ddns_reverse_zone/>
@@ -8873,9 +8903,9 @@ __qfeeds_malware_ip</content>
     </QFeedsConnector>
   </OPNsense>
   <revision>
-    <username>marcel@172.17.10.12</username>
-    <description>/api/firewall/alias/set_geo_ip made changes</description>
-    <time>1798030470.50</time>
+    <username>(root)@172.17.202.3</username>
+    <description>Merged system,cert,ca,crl,virtualip,staticroutes,gateways,OPNsense,sysctl,ntpd,ifgroups,filter,schedules,aliases,nat,unbound config sections from XMLRPC client.</description>
+    <time>1798030801.22</time>
   </revision>
   <hasync version="1.0.2" persisted_at="1792880336.84" description="HA sync">
     <disablepreempt>0</disablepreempt>
@@ -8900,44 +8930,10 @@ __qfeeds_malware_ip</content>
   <gres version="1.0.0" persisted_at="1791568780.43" description="GRE devices"/>
   <laggs version="1.0.0" persisted_at="1791568780.48" description="LAGG devices"/>
   <virtualip version="1.0.1" persisted_at="1798027357.30" description="Virtual IP configuration">
-    <vip uuid="ef547d7b-dc7b-40b2-b2a7-de11a036fd44">
+    <vip uuid="c544aa72-7029-45ab-8bce-6723f08ccd8c">
       <interface>lan</interface>
       <mode>ipalias</mode>
-      <subnet>2a02:a451:f891:a::4</subnet>
-      <subnet_bits>64</subnet_bits>
-      <gateway/>
-      <noexpand>0</noexpand>
-      <nobind>0</nobind>
-      <password/>
-      <vhid/>
-      <advbase>1</advbase>
-      <advskew>0</advskew>
-      <peer/>
-      <peer6/>
-      <nosync>0</nosync>
-      <descr/>
-    </vip>
-    <vip uuid="6ac99e50-5e82-43b9-ad47-b6d1c6eeffad">
-      <interface>opt3</interface>
-      <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:46::4</subnet>
-      <subnet_bits>64</subnet_bits>
-      <gateway/>
-      <noexpand>0</noexpand>
-      <nobind>0</nobind>
-      <password/>
-      <vhid/>
-      <advbase>1</advbase>
-      <advskew>0</advskew>
-      <peer/>
-      <peer6/>
-      <nosync>0</nosync>
-      <descr>ULA Alias</descr>
-    </vip>
-    <vip uuid="02a6087c-9df9-48f6-9311-12e2bab4d0f7">
-      <interface>opt2</interface>
-      <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:3c::4</subnet>
+      <subnet>fd86:f646:b304:a::4</subnet>
       <subnet_bits>64</subnet_bits>
       <gateway/>
       <noexpand>0</noexpand>
@@ -8968,10 +8964,10 @@ __qfeeds_malware_ip</content>
       <nosync>0</nosync>
       <descr>ULA Alias</descr>
     </vip>
-    <vip uuid="c544aa72-7029-45ab-8bce-6723f08ccd8c">
-      <interface>lan</interface>
+    <vip uuid="02a6087c-9df9-48f6-9311-12e2bab4d0f7">
+      <interface>opt2</interface>
       <mode>ipalias</mode>
-      <subnet>fd86:f646:b304:a::4</subnet>
+      <subnet>fd86:f646:b304:3c::4</subnet>
       <subnet_bits>64</subnet_bits>
       <gateway/>
       <noexpand>0</noexpand>
@@ -8984,6 +8980,40 @@ __qfeeds_malware_ip</content>
       <peer6/>
       <nosync>0</nosync>
       <descr>ULA Alias</descr>
+    </vip>
+    <vip uuid="6ac99e50-5e82-43b9-ad47-b6d1c6eeffad">
+      <interface>opt3</interface>
+      <mode>ipalias</mode>
+      <subnet>fd86:f646:b304:46::4</subnet>
+      <subnet_bits>64</subnet_bits>
+      <gateway/>
+      <noexpand>0</noexpand>
+      <nobind>0</nobind>
+      <password/>
+      <vhid/>
+      <advbase>1</advbase>
+      <advskew>0</advskew>
+      <peer/>
+      <peer6/>
+      <nosync>0</nosync>
+      <descr>ULA Alias</descr>
+    </vip>
+    <vip uuid="ef547d7b-dc7b-40b2-b2a7-de11a036fd44">
+      <interface>lan</interface>
+      <mode>ipalias</mode>
+      <subnet>2a02:a451:f891:a::4</subnet>
+      <subnet_bits>64</subnet_bits>
+      <gateway/>
+      <noexpand>0</noexpand>
+      <nobind>0</nobind>
+      <password/>
+      <vhid/>
+      <advbase>1</advbase>
+      <advskew>0</advskew>
+      <peer/>
+      <peer6/>
+      <nosync>0</nosync>
+      <descr/>
     </vip>
     <vip uuid="195bf459-003c-4215-8d59-1d9d7d65c64d">
       <interface>opt2</interface>
