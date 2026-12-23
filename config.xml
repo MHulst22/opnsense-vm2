@@ -158,7 +158,7 @@
     <firmware version="1.0.1" persisted_at="1791568778.01" description="Firmware settings">
       <mirror/>
       <flavour/>
-      <plugins>os-acme-client,os-git-backup,os-net-snmp,os-netflector,os-qemu-guest-agent,os-sftp-backup</plugins>
+      <plugins>os-acme-client,os-git-backup,os-net-snmp,os-netflector,os-q-feeds-connector,os-qemu-guest-agent,os-sftp-backup</plugins>
       <type/>
       <subscription/>
       <reboot>0</reboot>
@@ -8874,8 +8874,8 @@ __qfeeds_malware_ip</content>
   </OPNsense>
   <revision>
     <username>(root)</username>
-    <description>/usr/local/opnsense/mvc/script/run_migrations.php made changes</description>
-    <time>1798030334.78</time>
+    <description>/usr/local/opnsense/scripts/firmware/register.php made changes</description>
+    <time>1798030336.31</time>
   </revision>
   <hasync version="1.0.2" persisted_at="1792880336.84" description="HA sync">
     <disablepreempt>0</disablepreempt>
